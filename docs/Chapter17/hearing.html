@@ -495,20 +495,30 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-nature-of-sound">16.1. The Nature of Sound</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-as-a-pressure-wave">16.1.1. Sound as a Pressure Wave</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-sound">16.1.2. Properties of Sound</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-wavelengths-at-the-limits-of-hearing">16.1.3. Example Problem: Wavelengths at the Limits of Hearing</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-intensity-and-sound-level">16.2. Sound Intensity and Sound Level</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-intensity-and-sound-level">16.2. Sound Intensity and Sound Level</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-from-pressure-amplitude-to-sound-level">16.2.1. Example Problem: From Pressure Amplitude to Sound Level</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-doubling-the-sound-intensity">16.2.2. Example Problem: Doubling the Sound Intensity</a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-and-human-hearing">16.3. Resonance and Human Hearing</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-a-open-tube-closed-at-one-end">16.3.1. Resonance for a Open Tube Closed at One End</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-a-open-tube-at-both-ends">16.3.2. Resonance for a Open Tube at Both Ends</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-an-open-tube-closed-at-one-end">16.3.1. Resonance for an Open Tube Closed at One End</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-an-open-tube-at-both-ends">16.3.2. Resonance for an Open Tube at Both Ends</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#human-hearing-and-perception">16.3.3. Human Hearing and Perception</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-hearing-mechanism">16.3.4. The Hearing Mechanism</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-a-tube-closed-at-one-end">16.3.5. Example Problem: A Tube Closed at One End</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-reading-equal-loudness-contours">16.3.6. Example Problem: Reading Equal-Loudness Contours</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#doppler-effect-and-ultrasound">16.4. Doppler Effect and Ultrasound</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-doppler-effect">16.4.1. The Doppler Effect</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ultrasound-in-medical-therapy">16.4.2. Ultrasound in Medical Therapy</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ultrasound-in-medical-diagnostics">16.4.3. Ultrasound in Medical Diagnostics</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-the-frequency-of-a-passing-train-horn">16.4.4. Example Problem: The Frequency of a Passing Train Horn</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-ultrasound-reflection-at-a-tissue-boundary">16.4.5. Example Problem: Ultrasound Reflection at a Tissue Boundary</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-a-double-doppler-shift-from-moving-blood">16.4.6. Example Problem: A Double Doppler Shift from Moving Blood</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#homework">16.5. Homework</a><ul class="nav section-nav flex-column">
@@ -530,13 +540,24 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="hearing">
 <h1><span class="section-number">16. </span>Hearing<a class="headerlink" href="#hearing" title="Link to this heading">#</a></h1>
-<p>Nov 08, 2026 | 7336 words | 49 min read</p>
+<p>Nov 08, 2026 | 10256 words | 68 min read</p>
+<div class="tip admonition">
+<p class="admonition-title">Chapter roadmap</p>
+<p>Sound connects traveling pressure disturbances to the sensations of pitch and loudness. This chapter uses wave motion, resonance, and frequency shifts to explain hearing and ultrasound.</p>
+<p>As you read, focus on three questions:</p>
+<ol class="arabic simple">
+<li><p>How do frequency, wavelength, pressure amplitude, and intensity describe different aspects of a sound?</p></li>
+<li><p>How do interference and resonance help explain musical instruments and the response of the ear?</p></li>
+<li><p>How does motion change an observed frequency, and how can reflected ultrasound reveal motion inside the body?</p></li>
+</ol>
+<p>The worked examples connect these ideas to audible wavelengths, decibel levels, resonant tubes, and Doppler measurements.</p>
+</div>
 <section id="the-nature-of-sound">
 <h2><span class="section-number">16.1. </span>The Nature of Sound<a class="headerlink" href="#the-nature-of-sound" title="Link to this heading">#</a></h2>
 <section id="sound-as-a-pressure-wave">
 <h3><span class="section-number">16.1.1. </span>Sound as a Pressure Wave<a class="headerlink" href="#sound-as-a-pressure-wave" title="Link to this heading">#</a></h3>
 <p>Sounds are one way that we experience waves in our day-to-day lives.  <strong>Hearing</strong> is the perception of sound, just as vision is the perception of visible light.  But there are other applications of sound, such as ultrasound, which is used to form medical images and used in some treatments.</p>
-<p>The physical phenomenon of of sound is defined as a disturbance of matter that is transmitted from its source outward as a wave (i.e., <em>sound is a wave</em>).  On the atomic scale, it is a disturbance of atoms that is far more ordered than their thermal motions.</p>
+<p>The physical phenomenon of sound is defined as a disturbance of matter that is transmitted from its source outward as a wave (i.e., <em>sound is a wave</em>).  On the atomic scale, it is a disturbance of atoms that is far more ordered than their thermal motions.</p>
 <p>A vibrating string produces a sound wave through an oscillating string that transfers energy to the air, mostly as thermal energy by turbulence.  But a small part of the string’s energy goes into compressing and expanding the surrounding air, creating slightly higher and lower local pressures.  These compressions (high pressure) and rarefactions (low pressure) move out as longitudinal pressure waves having the same frequency as the string.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
@@ -592,7 +613,7 @@ Guitar Pluck Demonstrated</label><div class="sd-tab-content docutils">
 </figure>
 </div>
 </div>
-<p>The amplitude of a sound wave decreases with distance from its source because the energy of the wave is spread over a larger and larger area.  This phenomenon occurs for light waves as an inverse square law.  Sound wave are also absorbed by objects (e.g., an eardrum) and converted to thermal energy by the viscosity of the air.  In addition, during each compression a little heat transfers <em>to the air</em> and during rarefaction even less heat transfers <em>from the air</em>.  The heat transfer reduces the organized disturbance into random thermal motions.</p>
+<p>The amplitude of a sound wave decreases with distance from its source because the energy of the wave is spread over a larger and larger area.  This phenomenon occurs for light waves as an inverse square law.  Sound waves are also absorbed by objects (e.g., an eardrum) and converted to thermal energy by the viscosity of the air.  In addition, during each compression a little heat transfers <em>to the air</em> and during rarefaction even less heat transfers <em>from the air</em>.  The heat transfer reduces the organized disturbance into random thermal motions.</p>
 <figure class="align-default" id="fig-waves-eardrum">
 <img alt="Anatomical cross-section of the human ear showing alternating compressions and rarefactions traveling through the ear canal toward the eardrum. The pressure difference across the eardrum produces a net force, which is transmitted through the ossicles toward the cochlea." class="custom-wide-figure" src="../_images/Sound_waves_striking_the_eardrum.png" />
 <figcaption>
@@ -602,11 +623,11 @@ Guitar Pluck Demonstrated</label><div class="sd-tab-content docutils">
 </section>
 <section id="properties-of-sound">
 <h3><span class="section-number">16.1.2. </span>Properties of Sound<a class="headerlink" href="#properties-of-sound" title="Link to this heading">#</a></h3>
-<p>Sound travels at a certain speed and has the properties of <em>frequency</em> and <em>wavelength</em>.  From a fireworks display we see the flash of an explosion well before its sound is heard, which implies that sound travels a finite speed and is much slower than light.  You can also directly sense the frequency of sound through <strong>pitch</strong>.</p>
+<p>Sound travels at a certain speed and has the properties of <em>frequency</em> and <em>wavelength</em>.  From a fireworks display we see the flash of an explosion well before its sound is heard, which implies that sound travels at a finite speed and is much slower than light.  You can also directly sense the frequency of sound through <strong>pitch</strong>.</p>
 <p>The wavelength of sound is not directly sensed, but indirect evidence is found in the correlation of the size of musical instruments with their pitch.  Small instruments (e.g., a piccolo) typically make high-pitch sounds, while large instruments (e.g., a tuba) make low-pitch sounds.  High pitch means small wavelength, where the instrument size is directly related.</p>
 <p>The speed of sound is related to the product of the frequency with the wavelength (as is the case for all waves):</p>
-<div class="amsmath math notranslate nohighlight" id="equation-ec19a3ea-d76b-4b6f-9f6c-32d7173a5e91">
-<span class="eqno">(16.1)<a class="headerlink" href="#equation-ec19a3ea-d76b-4b6f-9f6c-32d7173a5e91" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-5f02797b-1aa8-42b7-aae8-6c93a44a5c44">
+<span class="eqno">(16.1)<a class="headerlink" href="#equation-5f02797b-1aa8-42b7-aae8-6c93a44a5c44" title="Permalink to this equation">#</a></span>\[\begin{align}
 v_{\rm wave} = f\lambda,
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the speed of sound (wave speed), <span class="math notranslate nohighlight">\(f\)</span> is its frequency, and <span class="math notranslate nohighlight">\(\lambda\)</span> is its wavelength.</p>
@@ -694,13 +715,13 @@ v_{\rm wave} = f\lambda,
 </div>
 <p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength">OpenStax, College Physics 2e, Table 17.1</a>. Values are approximate and depend on temperature and material properties.</em></p>
 <p>The speed of sound is affected by temperature in a given medium.  For air at sea level, the speed of sound is given by</p>
-<div class="amsmath math notranslate nohighlight" id="equation-a3e9c64b-ae1d-48b5-bf25-e342ede5c60c">
-<span class="eqno">(16.2)<a class="headerlink" href="#equation-a3e9c64b-ae1d-48b5-bf25-e342ede5c60c" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-5cee4f59-98f8-4178-8dff-2032a2c40f5c">
+<span class="eqno">(16.2)<a class="headerlink" href="#equation-5cee4f59-98f8-4178-8dff-2032a2c40f5c" title="Permalink to this equation">#</a></span>\[\begin{align}
 v_{\rm wave} = (331\ {\rm m/s})\sqrt{\frac{T}{273\ {\rm K}}},
 \end{align}\]</div>
 <p>where the temperature <span class="math notranslate nohighlight">\(T\)</span> is in units of kelvin.  The speed of sound in gases is related to the average speed of particles in the gas (<span class="math notranslate nohighlight">\(v_{\rm rms}\)</span>) so that</p>
-<div class="amsmath math notranslate nohighlight" id="equation-e221ea69-0eeb-4ff5-af82-8037d9adc06b">
-<span class="eqno">(16.3)<a class="headerlink" href="#equation-e221ea69-0eeb-4ff5-af82-8037d9adc06b" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-9d10cc72-7d31-4fb0-a295-cb50a734ec2f">
+<span class="eqno">(16.3)<a class="headerlink" href="#equation-9d10cc72-7d31-4fb0-a295-cb50a734ec2f" title="Permalink to this equation">#</a></span>\[\begin{align}
 v_{\rm rms} = \sqrt{\frac{3kT}{m}},
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(k\)</span> is the Boltzmann constant and <span class="math notranslate nohighlight">\(m\)</span> is the mass of each (identical) particle in the gas.  At <span class="math notranslate nohighlight">\(0^\circ{\rm C}\)</span>, the speed of sound is <span class="math notranslate nohighlight">\(331\ {\rm m/s}\)</span>, where it is <span class="math notranslate nohighlight">\(343\ {\rm m/s}\)</span> at <span class="math notranslate nohighlight">\(20^\circ{\rm C}\)</span>.</p>
@@ -708,29 +729,105 @@ v_{\rm rms} = \sqrt{\frac{3kT}{m}},
 <p>Suppose the high-frequency sounds traveled faster, then the sound from the low-pitch instruments would lag relative to the high-pitch ones, depending on how far away you were.  But the music from all instruments arrives in cadence independent of distance so all frequencies must travel at nearly the same speed (recall <span class="math notranslate nohighlight">\(v_{\rm wave} = f\lambda\)</span>).</p>
 <p>In a given medium under fixed conditions, <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is constant and the higher the frequency, the smaller the wavelength.</p>
 </section>
+<section id="example-problem-wavelengths-at-the-limits-of-hearing">
+<h3><span class="section-number">16.1.3. </span>Example Problem: Wavelengths at the Limits of Hearing<a class="headerlink" href="#example-problem-wavelengths-at-the-limits-of-hearing" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: Wavelengths at the Limits of Hearing</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Estimate the wavelengths of sounds at <span class="math notranslate nohighlight">\(20\ {\rm Hz}\)</span> and <span class="math notranslate nohighlight">\(2.0\times10^4\ {\rm Hz}\)</span> in air at <span class="math notranslate nohighlight">\(30^\circ{\rm C}\)</span>. Treat the frequency limits as approximate values with two significant figures.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The sound travels through stationary air whose temperature determines its propagation speed. Each wavelength is the distance the disturbance travels during one period, so we can find the speed from the air temperature and then divide that speed by each frequency. The lower frequency must correspond to the longer wavelength because both sounds travel through the same medium.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text">The wave-speed relationship <span class="math notranslate nohighlight">\(v_{\rm wave}=f\lambda\)</span> gives the wavelength as</p>
+<div class="math notranslate nohighlight">
+\[\lambda=\frac{v_{\rm wave}}{f}.\]</div>
+<p class="sd-card-text">The temperature-dependent speed model uses absolute temperature, so the stated air temperature corresponds to <span class="math notranslate nohighlight">\(T\approx303\ {\rm K}\)</span>. Combining this model with the wavelength relationship gives</p>
+<div class="math notranslate nohighlight">
+\[\lambda=\frac{331\ {\rm m/s}}{f}\sqrt{\frac{T}{273\ {\rm K}}}.\]</div>
+<p class="sd-card-text">Substituting the temperature gives a speed of approximately <span class="math notranslate nohighlight">\(349\ {\rm m/s}\)</span>, with a guard digit retained. Using the unrounded speed in each calculation gives</p>
+<div class="amsmath math notranslate nohighlight">
+\[\begin{align*}
+\lambda_{\rm low}&amp;=\frac{(331\ {\rm m/s})\sqrt{303/273}}{20\ {\rm Hz}}\approx17\ {\rm m},\\
+\lambda_{\rm high}&amp;=\frac{(331\ {\rm m/s})\sqrt{303/273}}{2.0\times10^4\ {\rm Hz}}\approx0.017\ {\rm m}.
+\end{align*}\]</div>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The audible limits correspond to wavelengths of approximately <span class="math notranslate nohighlight">\(17\ {\rm m}\)</span> and <span class="math notranslate nohighlight">\(0.017\ {\rm m}\)</span>, or <span class="math notranslate nohighlight">\(1.7\ {\rm cm}\)</span>. The frequencies differ by a factor of one thousand, and the wavelengths differ by the reciprocal factor, as expected for a common wave speed.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength">OpenStax, College Physics 2e, Example 17.1</a>.</em></p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Two fireworks explode at different distances from you. One flash and report seem simultaneous, but the other report arrives noticeably after its flash. Why?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">Sound travels much more slowly than light. For the nearer firework, the difference in arrival times may be too small to notice; for the more distant firework, the sound takes appreciably longer to arrive. The delay comes from propagation, not from the flash causing the explosion.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength">OpenStax, College Physics 2e, Section 17.2</a>.</em></p>
+</div>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>One unfamiliar musical instrument produces high pitches and another produces low pitches. What visible feature could help you predict which is which before hearing them?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The characteristic size of the vibrating string or air column provides a useful clue. Among otherwise similar instruments, smaller vibrating systems generally support shorter wavelengths and higher frequencies. Size alone is not conclusive because tension, material properties, and boundary conditions also matter.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength">OpenStax, College Physics 2e, Section 17.2</a>.</em></p>
+</div>
+</section>
 </section>
 <section id="sound-intensity-and-sound-level">
 <h2><span class="section-number">16.2. </span>Sound Intensity and Sound Level<a class="headerlink" href="#sound-intensity-and-sound-level" title="Link to this heading">#</a></h2>
-<p>High noise exposure is hazardous to hearing, where it is common for musicians to have hearing losses that are sufficiently severe that they interfere with the musicians’ abilities to perform.  The relevant quantity is sound intensity, which is valid for all sounds regardless whether they are in the audible range.</p>
+<p>High noise exposure is hazardous to hearing, where it is common for musicians to have hearing losses that are sufficiently severe that they interfere with the musicians’ abilities to perform.  The relevant quantity is sound intensity, which is valid for all sounds regardless of whether they are in the audible range.</p>
 <p><strong>Intensity</strong> is defined as the power per unit area carried by a wave, where the SI unit is <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>.  In equation form the intensity <span class="math notranslate nohighlight">\(I\)</span> is given by</p>
-<div class="amsmath math notranslate nohighlight" id="equation-3cc0b031-e2eb-46b9-9910-734177b59d1f">
-<span class="eqno">(16.4)<a class="headerlink" href="#equation-3cc0b031-e2eb-46b9-9910-734177b59d1f" title="Permalink to this equation">#</a></span>\[\begin{align} 
+<div class="amsmath math notranslate nohighlight" id="equation-a0dd2707-f06a-4a48-875d-328975befb99">
+<span class="eqno">(16.4)<a class="headerlink" href="#equation-a0dd2707-f06a-4a48-875d-328975befb99" title="Permalink to this equation">#</a></span>\[\begin{align} 
 I = \frac{P}{A}.
 \end{align}\]</div>
-<p>The intensity of a sound wave is related to tis amplitude squared by the following:</p>
-<div class="amsmath math notranslate nohighlight" id="equation-2caf7201-35e5-4cf7-8cf9-d90aa6a3e601">
-<span class="eqno">(16.5)<a class="headerlink" href="#equation-2caf7201-35e5-4cf7-8cf9-d90aa6a3e601" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>The intensity of a sound wave is related to its amplitude squared by the following:</p>
+<div class="amsmath math notranslate nohighlight" id="equation-dd7ccab3-2ca6-4b45-80dc-57c3f617d068">
+<span class="eqno">(16.5)<a class="headerlink" href="#equation-dd7ccab3-2ca6-4b45-80dc-57c3f617d068" title="Permalink to this equation">#</a></span>\[\begin{align}
 I = \frac{(\Delta p)^2}{2\rho v_{\rm wave}}.
 \end{align}\]</div>
-<p>Here <span class="math notranslate nohighlight">\(\Delta p\)</span> is pressure amplitude (i.e., half the difference between the maximum and minimum pressure in the sound wave) in units of <span class="math notranslate nohighlight">\(\rm Pa\)</span> or <span class="math notranslate nohighlight">\(N/m^2\)</span>.</p>
+<p>Here <span class="math notranslate nohighlight">\(\Delta p\)</span> is pressure amplitude (i.e., half the difference between the maximum and minimum pressure in the sound wave) in units of <span class="math notranslate nohighlight">\(\rm Pa\)</span> or <span class="math notranslate nohighlight">\({\rm N/m^2}\)</span>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>We use the <em>lowercase</em> <span class="math notranslate nohighlight">\(p\)</span> for pressure to distinguish it from power <span class="math notranslate nohighlight">\(P\)</span>, which is also related to the equation for intensity <span class="math notranslate nohighlight">\(I\)</span>.</p>
 </div>
-<p>The kinetic energy of an oscillating element of air due to a traveling sound wave is proportional to its amplitude squared.  In this equation, it also depends on the density of the material <span class="math notranslate nohighlight">\(\rho\)</span> in which the sound travels and the speed of sound <span class="math notranslate nohighlight">\(v{\rm wave}\)</span> in the medium.  This is consistent with the sound waves produced by some vibration, where they have a greater pressure amplitude when there is more air compressed to make the sound.</p>
-<p>Sound intensity levels are also measured in decibels <span class="math notranslate nohighlight">\(\rm dB\)</span> much more often that in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>.  Our ears perceive sound intensity following logarithm rather than directly to the intensity.  The <strong>sound intensity level</strong> <span class="math notranslate nohighlight">\(\beta\)</span> in decibels of a sound having an intensity <span class="math notranslate nohighlight">\(I\)</span> (in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>) is defined as</p>
-<div class="amsmath math notranslate nohighlight" id="equation-fbcb37a6-8dbb-4f93-b8a7-bffaf60e99d1">
-<span class="eqno">(16.6)<a class="headerlink" href="#equation-fbcb37a6-8dbb-4f93-b8a7-bffaf60e99d1" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>The kinetic energy of an oscillating element of air due to a traveling sound wave is proportional to its amplitude squared.  In this equation, it also depends on the density of the material <span class="math notranslate nohighlight">\(\rho\)</span> in which the sound travels and the speed of sound <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> in the medium.  This is consistent with the sound waves produced by some vibration, where they have a greater pressure amplitude when there is more air compressed to make the sound.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>How is the amplitude of a sound related to its perceived loudness?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">For otherwise comparable sounds at the same frequency, increasing pressure amplitude increases intensity and generally increases perceived loudness. Intensity grows with the square of pressure amplitude, but perceived loudness does not increase in direct proportion to amplitude. Frequency and the listener’s hearing also affect the perception.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level">OpenStax, College Physics 2e, Section 17.3</a>.</em></p>
+</div>
+<p>Sound intensity levels are also measured in decibels <span class="math notranslate nohighlight">\(\rm dB\)</span> much more often than in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>.  Our ears perceive sound intensity approximately logarithmically rather than in direct proportion to the intensity.  The <strong>sound intensity level</strong> <span class="math notranslate nohighlight">\(\beta\)</span> in decibels of a sound having an intensity <span class="math notranslate nohighlight">\(I\)</span> (in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>) is defined as</p>
+<div class="amsmath math notranslate nohighlight" id="equation-8a23a23d-c455-4073-9878-120520076168">
+<span class="eqno">(16.6)<a class="headerlink" href="#equation-8a23a23d-c455-4073-9878-120520076168" title="Permalink to this equation">#</a></span>\[\begin{align}
 \beta({\rm dB}) = 10\log_{10}\left(\frac{I}{I_0}\right),
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(I_0 = 10^{-12}\ {\rm W/m^2}\)</span> is a reference intensity.  This is the lowest (or threshold) intensity of sound a person with <em>normal</em> hearing can perceive at <span class="math notranslate nohighlight">\(f = 1000\ {\rm Hz}\)</span>.</p>
@@ -813,13 +910,26 @@ I = \frac{(\Delta p)^2}{2\rho v_{\rm wave}}.
 </table>
 </div>
 <p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level">OpenStax, College Physics 2e, Table 17.2</a>. Sound levels are approximate; hearing-damage risk depends on intensity and exposure duration.</em></p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Give examples of sounds near <span class="math notranslate nohighlight">\(10\ {\rm dB}\)</span>, <span class="math notranslate nohighlight">\(50\ {\rm dB}\)</span>, and <span class="math notranslate nohighlight">\(100\ {\rm dB}\)</span>.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The chapter’s table gives rustling leaves near <span class="math notranslate nohighlight">\(10\ {\rm dB}\)</span>, an average office or soft music near <span class="math notranslate nohighlight">\(50\ {\rm dB}\)</span>, and a noisy factory or a siren heard from about <span class="math notranslate nohighlight">\(30\ {\rm m}\)</span> near <span class="math notranslate nohighlight">\(100\ {\rm dB}\)</span>. These are representative levels rather than fixed properties of the sources; distance and the surrounding environment change a measured level.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level">OpenStax, College Physics 2e, Section 17.3</a>.</em></p>
+</div>
 <p>The decibel level of a sound having the threshold intensity <span class="math notranslate nohighlight">\(I_0\)</span> is <span class="math notranslate nohighlight">\(\beta = 0\ {\rm dB}\)</span> because <span class="math notranslate nohighlight">\(\log_{\rm 10} 1 = 0\)</span>.</p>
 <p>The intensity (in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>) is quite small for most sounds.  The ear is sensitive to as little as a <em>trillionth</em> of a <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>, which is impressive considering that the area of the eardrum is only about <span class="math notranslate nohighlight">\(1\ {\rm cm^2}\)</span> and only <span class="math notranslate nohighlight">\(10^{-16}\ {\rm W}\)</span> falls on it at the threshold of hearing.</p>
 <p>Sound intensity varies by a factor of <span class="math notranslate nohighlight">\(10^{12}\)</span> from the threshold level to a sound that causes damage in seconds.  You are unaware of this tremendous range because how your ears respond can be described approximately as the logarithm of intensity.  Thus sound intensity levels in <span class="math notranslate nohighlight">\(\rm dB\)</span> fit your experience better than in <span class="math notranslate nohighlight">\(\rm W/m^2\)</span>.  It also helps to scale the values into an accessible number range rather than excessive exponents (e.g., <span class="math notranslate nohighlight">\(10^{-11}\)</span>).</p>
-<p>Because it is a logarithmic scale with a base <span class="math notranslate nohighlight">\(10\)</span>, this means that each factor of <span class="math notranslate nohighlight">\(10\)</span> in intensity corresponds to <span class="math notranslate nohighlight">\(10\ {\rm dB}\)</span>.  For example, a <span class="math notranslate nohighlight">\(\beta_2 = 90\ {\rm dB}\)</span> sound compared with a <span class="math notranslate nohighlight">\(
-\beta_1 = 60\ {\rm dB}\)</span> sound is <span class="math notranslate nohighlight">\(\beta_2-\beta_1 = 30\ {\rm dB}\)</span> greater, or <em>three factors of</em> <span class="math notranslate nohighlight">\(10\)</span> (i.e., <span class="math notranslate nohighlight">\(10^3\times\)</span>) as intense.  Consider the difference in sound levels as <span class="math notranslate nohighlight">\(\beta_2-\beta_1\)</span>, then we can derive a relationship</p>
-<div class="amsmath math notranslate nohighlight" id="equation-e20dc3b4-8faa-41cc-8fe1-7e1ab460791f">
-<span class="eqno">(16.7)<a class="headerlink" href="#equation-e20dc3b4-8faa-41cc-8fe1-7e1ab460791f" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>Because it is a logarithmic scale with a base <span class="math notranslate nohighlight">\(10\)</span>, this means that each factor of <span class="math notranslate nohighlight">\(10\)</span> in intensity corresponds to <span class="math notranslate nohighlight">\(10\ {\rm dB}\)</span>.  For example, a <span class="math notranslate nohighlight">\(\beta_2 = 90\ {\rm dB}\)</span> sound compared with a <span class="math notranslate nohighlight">\(\beta_1 = 60\ {\rm dB}\)</span> sound is <span class="math notranslate nohighlight">\(\beta_2-\beta_1 = 30\ {\rm dB}\)</span> greater, or <em>three factors of</em> <span class="math notranslate nohighlight">\(10\)</span> (i.e., <span class="math notranslate nohighlight">\(10^3\times\)</span>) as intense.  Consider the difference in sound levels as <span class="math notranslate nohighlight">\(\beta_2-\beta_1\)</span>, then we can derive a relationship</p>
+<div class="amsmath math notranslate nohighlight" id="equation-1ddb1469-9477-4b49-97ed-b38f2e48ace5">
+<span class="eqno">(16.7)<a class="headerlink" href="#equation-1ddb1469-9477-4b49-97ed-b38f2e48ace5" title="Permalink to this equation">#</a></span>\[\begin{align}
 \beta_2 - \beta_1 &amp;= 10\left[\log_{\rm 10}\left(\frac{I_2}{I_0}\right) - \log_{\rm 10}\left(\frac{I_1}{I_0}\right)\right], \\[6pt]
 \frac{\beta_2-\beta_1}{10} &amp;= \log_{\rm 10}{I_2} - \log_{10}{I_1} = \log_{10}\left(\frac{I_2}{I_1}\right), \\[6pt]
 \frac{I_2}{I_1} &amp;= 10^{(\beta_2-\beta_1)/10}.
@@ -827,6 +937,73 @@ I = \frac{(\Delta p)^2}{2\rho v_{\rm wave}}.
 <p>Now we can see directly that</p>
 <div class="math notranslate nohighlight">
 \[\frac{I_2}{I_1} = 10^{30/10} = 10^3. \]</div>
+<section id="example-problem-from-pressure-amplitude-to-sound-level">
+<h3><span class="section-number">16.2.1. </span>Example Problem: From Pressure Amplitude to Sound Level<a class="headerlink" href="#example-problem-from-pressure-amplitude-to-sound-level" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: From Pressure Amplitude to Sound Level</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>A sinusoidal sound wave in air at <span class="math notranslate nohighlight">\(0^\circ{\rm C}\)</span> has a peak pressure amplitude of <span class="math notranslate nohighlight">\(0.656\ {\rm Pa}\)</span>. Use an air density of <span class="math notranslate nohighlight">\(1.29\ {\rm kg/m^3}\)</span> and a sound speed of <span class="math notranslate nohighlight">\(331\ {\rm m/s}\)</span> to calculate its average intensity and sound intensity level. The reference intensity is <span class="math notranslate nohighlight">\(I_0=10^{-12}\ {\rm W/m^2}\)</span>.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The pressure amplitude describes the oscillation about the ambient pressure, rather than the ambient pressure itself. We treat the sound as a traveling sinusoidal wave in a uniform medium and use its pressure amplitude to determine the average energy flow per unit area. Comparing that intensity with the reference intensity then gives the logarithmic sound level.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text">The average intensity depends on the square of the peak pressure amplitude, so the traveling-wave model gives</p>
+<div class="math notranslate nohighlight">
+\[I=\frac{(\Delta p)^2}{2\rho v_{\rm wave}}.\]</div>
+<p class="sd-card-text">The intensity level is <span class="math notranslate nohighlight">\(\beta=10\log_{10}(I/I_0)\ {\rm dB}\)</span>. Substituting the symbolic intensity into this definition gives a direct expression in terms of the wave properties,</p>
+<div class="math notranslate nohighlight">
+\[\beta=10\log_{10}\left[\frac{(\Delta p)^2}{2\rho v_{\rm wave}I_0}\right]\ {\rm dB}.\]</div>
+<p class="sd-card-text">The given values therefore produce the average intensity</p>
+<div class="math notranslate nohighlight">
+\[I=\frac{(0.656\ {\rm Pa})^2}{2(1.29\ {\rm kg/m^3})(331\ {\rm m/s})}=5.04\times10^{-4}\ {\rm W/m^2}.\]</div>
+<p class="sd-card-text">Using the unrounded intensity in the logarithm gives</p>
+<div class="math notranslate nohighlight">
+\[\beta=10\log_{10}\left(\frac{5.04\times10^{-4}\ {\rm W/m^2}}{10^{-12}\ {\rm W/m^2}}\right)\ {\rm dB}\approx87.0\ {\rm dB}.\]</div>
+<p class="sd-card-text">The intensity is reported with three significant figures, and the logarithmic level is reported to a tenth of a decibel.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The average intensity is <span class="math notranslate nohighlight">\(5.04\times10^{-4}\ {\rm W/m^2}\)</span> and its level is approximately <span class="math notranslate nohighlight">\(87.0\ {\rm dB}\)</span>. The intensity is between <span class="math notranslate nohighlight">\(10^8\)</span> and <span class="math notranslate nohighlight">\(10^9\)</span> times the reference intensity, so a level between <span class="math notranslate nohighlight">\(80\)</span> and <span class="math notranslate nohighlight">\(90\ {\rm dB}\)</span> is consistent with the logarithmic definition.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level">OpenStax, College Physics 2e, Example 17.2</a>.</em></p>
+</section>
+<section id="example-problem-doubling-the-sound-intensity">
+<h3><span class="section-number">16.2.2. </span>Example Problem: Doubling the Sound Intensity<a class="headerlink" href="#example-problem-doubling-the-sound-intensity" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: Doubling the Sound Intensity</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>How much does the sound intensity level increase when the intensity doubles? Treat the factor of two as exact.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The question concerns a difference in sound levels, so the original intensity need not be known. Both levels use the same reference intensity. Subtracting their logarithmic definitions lets us express the change entirely in terms of the ratio of the final intensity to the initial intensity.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text">The change in level is the difference between the two logarithmic intensity levels. The logarithm quotient rule combines this difference into</p>
+<div class="amsmath math notranslate nohighlight">
+\[\begin{align*}
+\Delta\beta&amp;=\beta_2-\beta_1,\\
+\Delta\beta&amp;=10\left[\log_{10}\left(\frac{I_2}{I_0}\right)-\log_{10}\left(\frac{I_1}{I_0}\right)\right]\ {\rm dB},\\
+\Delta\beta&amp;=10\log_{10}\left(\frac{I_2}{I_1}\right)\ {\rm dB}.
+\end{align*}\]</div>
+<p class="sd-card-text">The stipulated doubling makes the intensity ratio equal to two, so the level increase is</p>
+<div class="math notranslate nohighlight">
+\[\Delta\beta=10\log_{10}(2)\ {\rm dB}\approx3.0\ {\rm dB}.\]</div>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">Doubling the intensity increases the sound intensity level by approximately <span class="math notranslate nohighlight">\(3.0\ {\rm dB}\)</span>, regardless of the starting level. This is less than the <span class="math notranslate nohighlight">\(10\ {\rm dB}\)</span> increase associated with a tenfold intensity increase. Doubling intensity does not mean doubling either the decibel value or perceived loudness.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level">OpenStax, College Physics 2e, Example 17.3</a>.</em></p>
+</section>
 </section>
 <section id="resonance-and-human-hearing">
 <h2><span class="section-number">16.3. </span>Resonance and Human Hearing<a class="headerlink" href="#resonance-and-human-hearing" title="Link to this heading">#</a></h2>
@@ -838,18 +1015,32 @@ I = \frac{(\Delta p)^2}{2\rho v_{\rm wave}}.
 <p><span class="caption-number">Fig. 16.7 </span><span class="caption-text"><strong>Active noise cancellation in modern headphones.</strong> An external microphone detects incoming noise (orange), while a digital processor generates an opposing signal that the speaker produces as sound (cyan). Destructive interference reduces the unwanted sound near the listener’s ear, while an internal microphone monitors the remaining noise. The ear cushions also provide passive noise reduction by forming an acoustic seal. Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, <em>College Physics 2e</em>, Figure 17.21</a>.</span><a class="headerlink" href="#fig-active-noise-cancellation" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Sound waves in fluids are pressure wave and consistent with Pascal’s principle.  The pressures from two different sources add and subtract where the partial or exact cancellation of two pressures combine to produce a lower-intensity sound.  Although complete destructive interference is only possible in simplified cases, it is still possible for noise levels to decrease by <span class="math notranslate nohighlight">\(30\ {\rm dB}\)</span> or more using this technique.</p>
+<p>Sound waves in fluids are pressure waves and consistent with Pascal’s principle.  The pressures from two different sources add and subtract where the partial or exact cancellation of two pressures combine to produce a lower-intensity sound.  Although complete destructive interference is only possible in simplified cases, it is still possible for noise levels to decrease by <span class="math notranslate nohighlight">\(30\ {\rm dB}\)</span> or more using this technique.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>How do active noise-canceling headphones differ from headphones that reduce outside sound only by providing a physical barrier?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">A physical barrier reduces the sound transmitted to the ear. Active noise cancellation also uses microphones and electronics to produce sound that interferes destructively with unwanted sound near the ear. The active system does not remove sound everywhere in the room; its effect depends on the local phase and amplitude relationship.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, College Physics 2e, Section 17.5</a>.</em></p>
+</div>
 <p><em>Where else can we observe sound interference?</em></p>
 <p>All sound resonances (e.g., in musical instruments) are due to constructive and destructive interference.  Only the resonant frequencies interfere constructively to form standing waves, while others interfere destructively and are absent.</p>
 <div class="note admonition">
 <p class="admonition-title">Interference</p>
-<p>Interference is so fundamental to a wave where observation of interference is a proof the something exists as a wave.  The wave nature of light was established in the 1800s using experiments showing interference.  When electrons scatter from crystals, they exhibit interference.  These phenomena taken together illustration a prediction by symmetry that wave-nature of some matter corresponds to similar wave characteristics of light.</p>
+<p>Interference is so fundamental to a wave where observation of interference is a proof that something exists as a wave.  The wave nature of light was established in the 1800s using experiments showing interference.  When electrons scatter from crystals, they exhibit interference.  These phenomena taken together illustrate a prediction by symmetry that wave-nature of some matter corresponds to similar wave characteristics of light.</p>
 </div>
-<section id="resonance-for-a-open-tube-closed-at-one-end">
-<h3><span class="section-number">16.3.1. </span>Resonance for a Open Tube Closed at One End<a class="headerlink" href="#resonance-for-a-open-tube-closed-at-one-end" title="Link to this heading">#</a></h3>
+<section id="resonance-for-an-open-tube-closed-at-one-end">
+<h3><span class="section-number">16.3.1. </span>Resonance for an Open Tube Closed at One End<a class="headerlink" href="#resonance-for-an-open-tube-closed-at-one-end" title="Link to this heading">#</a></h3>
 <p>We can <em>generate</em> a sound wave in a tube that is closed at one end by using a tuning fork.  If the tuning fork has the right frequency, the air column in the tube resonates loudly.  This observation means that the air column has only certain natural frequencies.</p>
-<p>If the tube is just the right length, then the disturbance (sound wave) that travels down the tube reflects back and arrives at exactly half a cycle later.  It interferes constructively with the continuing sound produce by the tuning fork.  The incoming and reflected sounds from a standing wave in the tube.</p>
-<p>The standing wave has its maximum air displacement (an <strong>antinode</strong>) at the open end, where the motion is unconstrained and no displacement (a <strong>node</strong>) at the closed end.  The distance from an node to an antinode is <em>one-fourth of a wavelength</em> and this equals the length of the tube (i.e., <span class="math notranslate nohighlight">\(\lambda = 4L\)</span>).  This same resonance can be produced by a vibration introduced at or near the closed end of the tube.</p>
+<p>If the tube is just the right length, then the disturbance (sound wave) that travels down the tube reflects back and arrives at exactly half a cycle later.  It interferes constructively with the continuing sound produced by the tuning fork.  The incoming and reflected sounds form a standing wave in the tube.</p>
+<p>The standing wave has its maximum air displacement (an <strong>antinode</strong>) at the open end, where the motion is unconstrained and no displacement (a <strong>node</strong>) at the closed end.  The distance from a node to an antinode is <em>one-fourth of a wavelength</em> and this equals the length of the tube (i.e., <span class="math notranslate nohighlight">\(\lambda = 4L\)</span>).  This same resonance can be produced by a vibration introduced at or near the closed end of the tube.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-4" name="sd-tab-set-1" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-4">
@@ -897,7 +1088,7 @@ Quarter-Wave Resonance</label><div class="sd-tab-content docutils">
 <p>There are other (shorter wavelengths) that can resonate in an open tube with a closed end.  Here the standing wave has three-fourths of its wavelength in the tube or</p>
 <div class="math notranslate nohighlight">
 \[ L = \frac{3}{4}\lambda^\prime, \]</div>
-<p>so that <span class="math notranslate nohighlight">\(\lambda^\prime = 4L/3\)</span>.  There is actually a whole series of shorter-wavelength and higher frequency sounds that resonante in the tube.</p>
+<p>so that <span class="math notranslate nohighlight">\(\lambda^\prime = 4L/3\)</span>.  There is actually a whole series of shorter-wavelength and higher frequency sounds that resonate in the tube.</p>
 <ul class="simple">
 <li><p>The lowest resonant frequency is called the <strong>fundamental</strong>.</p></li>
 <li><p>All higher resonant frequencies (above the fundamental) are called <strong>overtones</strong>.</p></li>
@@ -910,37 +1101,51 @@ Quarter-Wave Resonance</label><div class="sd-tab-content docutils">
 <p><span class="caption-number">Fig. 16.11 </span><span class="caption-text"><strong>Odd harmonics in a tube closed at one end.</strong> The fundamental and first three overtones correspond to the first, third, fifth, and seventh harmonics. Their teal envelopes show the maximum air displacement, with a node at the closed end and an antinode at the open end. The allowed frequencies satisfy <span class="math notranslate nohighlight">\(f_n=nv_{\rm wave}/(4L)\)</span> for <span class="math notranslate nohighlight">\(n=1,3,5,\ldots\)</span>, neglecting the small open-end correction. Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, <em>College Physics 2e</em>, Figures 17.27–17.28</a>.</span><a class="headerlink" href="#fig-closed-open-tube-odd-harmonics" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>The fundamental and overtones can be present <em>simultaneously</em> in a variety of combinations.  For example, middle C on a trumpet has a distinctive sound compared to middle C on a clarinet, where both instruments are tubes open at one end.  the fundamental frequency is the same but the overtones and their mix of intensities are different.  This mix is what gives musical instruments (and human voices) timbre (i.e., their distinctive characteristics).</p>
-<p>Much of our speech is determined by shaping the cavity formed by the throat and mouth while positioning the tongue to adjust the fundamental and combination of overtones.  Simple resonant cavities can be made to resonant with the sound of the vowels.  For men during puberty, the larynx grows and the shape of the resonant cavity changes giving rise to the deepening of their voice.</p>
+<p>The fundamental and overtones can be present <em>simultaneously</em> in a variety of combinations.  For example, middle C on a trumpet has a distinctive sound compared to middle C on a clarinet, where both instruments are tubes open at one end.  The fundamental frequency is the same but the overtones and their mix of intensities are different.  This mix is what gives musical instruments (and human voices) timbre (i.e., their distinctive characteristics).</p>
+<p>Much of our speech is determined by shaping the cavity formed by the throat and mouth while positioning the tongue to adjust the fundamental and combination of overtones.  Simple resonant cavities can be made to resonate with the sound of the vowels.  For men during puberty, the larynx grows and the shape of the resonant cavity changes giving rise to the deepening of their voice.</p>
 <figure class="align-default" id="fig-vowel-articulation">
 <img alt="Realistic cross-sectional views of the human vocal tract comparing the ah and ee vowel sounds. The ah sound has a lowered jaw and a low, backward tongue position, while the ee sound has a raised jaw and a high, forward tongue position." class="custom-wide-figure" src="../_images/VowelArticulation_Annotated.png" />
 <figcaption>
 <p><span class="caption-number">Fig. 16.12 </span><span class="caption-text"><strong>Vocal-tract resonance and vowel production.</strong> The vocal folds generate sound that resonates within the throat and mouth. (a) Producing an “ah” sound involves lowering the tongue and jaw, creating a relatively wide oral passage. (b) Producing an “ee” sound involves raising the tongue toward the hard palate and reducing the mouth opening. These changes alter the resonant frequencies of the vocal tract, called <em>formants</em>, allowing different vowel sounds to be produced without necessarily changing the fundamental frequency of the vocal-fold vibration. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, <em>College Physics 2e</em>, Figure 17.29</a>.</span><a class="headerlink" href="#fig-vowel-articulation" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>For a tube closed at one end, the fundamental has <span class="math notranslate nohighlight">\(\lambda = 4L\)</span>, and frequency that is related to wavelength as well as the speed of sound, <span class="math notranslate nohighlight">\(v_{\rm wave} = f\lambda\)</span>.  We can combine these relations to get a equation for the fundamental frequency, or</p>
-<div class="amsmath math notranslate nohighlight" id="equation-93fb2b01-de39-4a1f-a66d-789fe4c58661">
-<span class="eqno">(16.8)<a class="headerlink" href="#equation-93fb2b01-de39-4a1f-a66d-789fe4c58661" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>For a tube closed at one end, the fundamental has <span class="math notranslate nohighlight">\(\lambda = 4L\)</span>, and frequency that is related to wavelength as well as the speed of sound, <span class="math notranslate nohighlight">\(v_{\rm wave} = f\lambda\)</span>.  We can combine these relations to get an equation for the fundamental frequency, or</p>
+<div class="amsmath math notranslate nohighlight" id="equation-a12d9594-5107-419e-912d-5aa26166adf0">
+<span class="eqno">(16.8)<a class="headerlink" href="#equation-a12d9594-5107-419e-912d-5aa26166adf0" title="Permalink to this equation">#</a></span>\[\begin{align}
 f = \frac{v_{\rm wave}}{\lambda} = \frac{v_{\rm wave}}{4L},
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is speed of sound in air and <span class="math notranslate nohighlight">\(L\)</span> is the length of the tube.  Similarly, for the first overtone we have</p>
-<div class="amsmath math notranslate nohighlight" id="equation-02b14f7f-45fb-4892-9805-65302199f7d4">
-<span class="eqno">(16.9)<a class="headerlink" href="#equation-02b14f7f-45fb-4892-9805-65302199f7d4" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-6165e0b9-fe9a-45f8-b607-1629a676c3ab">
+<span class="eqno">(16.9)<a class="headerlink" href="#equation-6165e0b9-fe9a-45f8-b607-1629a676c3ab" title="Permalink to this equation">#</a></span>\[\begin{align}
 f^\prime = \frac{v_{\rm wave}}{\lambda^\prime} = \frac{v_{\rm wave}}{4L/3} = \frac{3v_{\rm wave}}{4L} = 3f.
 \end{align}\]</div>
 <p>Because <span class="math notranslate nohighlight">\(f^\prime = 3f\)</span>, we call the first overtone the <em>third</em> harmonic.  We see a pattern that can be generalized to the resonant frequencies of <em>tube closed at one end</em> as</p>
-<div class="amsmath math notranslate nohighlight" id="equation-a1d3c818-cb99-4404-8d96-e398bcb0f62c">
-<span class="eqno">(16.10)<a class="headerlink" href="#equation-a1d3c818-cb99-4404-8d96-e398bcb0f62c" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-96e94185-335e-4f8d-8442-564b5db12c49">
+<span class="eqno">(16.10)<a class="headerlink" href="#equation-96e94185-335e-4f8d-8442-564b5db12c49" title="Permalink to this equation">#</a></span>\[\begin{align}
 f_n = \frac{nv_{\rm wave}}{4L}, \qquad n= 1,3,5, \ldots
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(f_1\)</span> is the fundamental, <span class="math notranslate nohighlight">\(f_3\)</span> is the first overtone, and so on.  Note that the resonant frequencies depend on the speed of sound which also depends on temperature.  This is why wind instruments need to “warm up” before a performance.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>How can the displacement node and antinode of the fundamental standing wave determine the length of a tube closed at one end and open at the other?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The closed end is a displacement node and the open end is a displacement antinode. In the fundamental mode, they are adjacent, so the tube spans one quarter of a wavelength. Knowing that wavelength determines the idealized tube length. Higher allowed modes contain additional node–antinode intervals, so the quarter-wavelength conclusion specifically requires the fundamental mode.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, College Physics 2e, Section 17.5</a>.</em></p>
+</div>
 </section>
-<section id="resonance-for-a-open-tube-at-both-ends">
-<h3><span class="section-number">16.3.2. </span>Resonance for a Open Tube at Both Ends<a class="headerlink" href="#resonance-for-a-open-tube-at-both-ends" title="Link to this heading">#</a></h3>
+<section id="resonance-for-an-open-tube-at-both-ends">
+<h3><span class="section-number">16.3.2. </span>Resonance for an Open Tube at Both Ends<a class="headerlink" href="#resonance-for-an-open-tube-at-both-ends" title="Link to this heading">#</a></h3>
 <p>Another type of tube is one that is <em>open at both ends</em> (e.g., organ pipes, flutes, and oboes).  The resonance of tubes open at both ends can be analyzed in a very similar fashion to tubes closed at one end.  The air columns in tubes open at both ends have maximum air displacements at both ends.</p>
 <p>We can see that the resonant frequencies of a tube open at both ends are:</p>
-<div class="amsmath math notranslate nohighlight" id="equation-00c048d5-1d7a-4439-8332-7969508449c5">
-<span class="eqno">(16.11)<a class="headerlink" href="#equation-00c048d5-1d7a-4439-8332-7969508449c5" title="Permalink to this equation">#</a></span>\[\begin{align}
+<div class="amsmath math notranslate nohighlight" id="equation-084822ea-b86f-4ad9-9c46-aeefb0f3191c">
+<span class="eqno">(16.11)<a class="headerlink" href="#equation-084822ea-b86f-4ad9-9c46-aeefb0f3191c" title="Permalink to this equation">#</a></span>\[\begin{align}
 f_n = n\frac{v_{\rm wave}}{2L}, \qquad n = 1,2,3,\ldots
 \end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(f_1\)</span> is the fundamental, <span class="math notranslate nohighlight">\(f_2\)</span> is the first overtone, <span class="math notranslate nohighlight">\(f_3\)</span> is the second overtone, and so on.</p>
@@ -952,9 +1157,23 @@ f_n = n\frac{v_{\rm wave}}{2L}, \qquad n = 1,2,3,\ldots
 </section>
 <section id="human-hearing-and-perception">
 <h3><span class="section-number">16.3.3. </span>Human Hearing and Perception<a class="headerlink" href="#human-hearing-and-perception" title="Link to this heading">#</a></h3>
-<p><strong>Hearing</strong> is the perception of sound, where normal human hearing is sensitive to frequencies from <span class="math notranslate nohighlight">\(20-20{,}000\ {\rm Hz}\)</span>.  Sounds below the lower threshold (<span class="math notranslate nohighlight">\(20\ {\rm Hz}\)</span>) are called <strong>infrasound</strong>, whereas those above the higher threshold (<span class="math notranslate nohighlight">\(20{,}000\ {\rm Hz}\)</span>) are <strong>ultrasound</strong>.  Neither infrasound nor ultrasound are perceived by the ear although infrasound can sometimes be felt as vibrations.   Other animals have different hearing ranges, where dogs can hear higher pitched sounds (up to <span class="math notranslate nohighlight">\(30{,}000\ {\rm Hz}\)</span>), whereas bats and dolphins can hear up to <span class="math notranslate nohighlight">\(100{,}000\ {\rm Hz}\)</span> sounds.  Elephants are known to respond to infrasounds.</p>
+<p><strong>Hearing</strong> is the perception of sound, where normal human hearing is sensitive to frequencies from <span class="math notranslate nohighlight">\(20-20{,}000\ {\rm Hz}\)</span>.  Sounds below the lower threshold (<span class="math notranslate nohighlight">\(20\ {\rm Hz}\)</span>) are called <strong>infrasound</strong>, whereas those above the higher threshold (<span class="math notranslate nohighlight">\(20{,}000\ {\rm Hz}\)</span>) are <strong>ultrasound</strong>.  Neither infrasound nor ultrasound is perceived by the ear although infrasound can sometimes be felt as vibrations.   Other animals have different hearing ranges, where dogs can hear higher pitched sounds (up to <span class="math notranslate nohighlight">\(30{,}000\ {\rm Hz}\)</span>), whereas bats and dolphins can hear up to <span class="math notranslate nohighlight">\(100{,}000\ {\rm Hz}\)</span> sounds.  Elephants are known to respond to infrasounds.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Are ultrasound and infrasound imperceptible to every organism that can hear?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">No. These terms refer to frequencies above and below the conventional human hearing range. Other species have different ranges: bats can detect ultrasonic frequencies, and elephants can respond to infrasonic frequencies. A sound outside a human listener’s range can therefore be audible to another animal.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-6-hearing">OpenStax, College Physics 2e, Section 17.6</a>.</em></p>
+</div>
 <p>The perception of frequency is called <strong>pitch</strong>.  Typically we can discriminate between two sounds if their frequencies differ by <span class="math notranslate nohighlight">\(0.3\%\)</span> or more.  For example, <span class="math notranslate nohighlight">\(500.0\ {\rm Hz}\)</span> and <span class="math notranslate nohighlight">\(501.5\ {\rm Hz}\)</span> are noticeably different.  Pitch perception is directly related to frequency and not affected by intensity.  <strong>Musical notes</strong> are particular sounds that have arisen to help standardize pitches.</p>
-<p>The ear is remarkably similar to low-intensity sounds.  The lowest audible intensity is about <span class="math notranslate nohighlight">\(10^{-12}\ {\rm W/m^2}\)</span> or <span class="math notranslate nohighlight">\(0\ {\rm dB}\)</span>.  The perception of intensity is called <strong>loudness</strong>.  At a given frequency, it is possible to discern differences of about <span class="math notranslate nohighlight">\(1\ {\rm dB}\)</span>, but loudness is not related to intensity alone.  Frequency has an effect on how loud a sound seems.</p>
+<p>The ear is remarkably sensitive to low-intensity sounds.  The lowest audible intensity is about <span class="math notranslate nohighlight">\(10^{-12}\ {\rm W/m^2}\)</span> or <span class="math notranslate nohighlight">\(0\ {\rm dB}\)</span>.  The perception of intensity is called <strong>loudness</strong>.  At a given frequency, it is possible to discern differences of about <span class="math notranslate nohighlight">\(1\ {\rm dB}\)</span>, but loudness is not related to intensity alone.  Frequency has an effect on how loud a sound seems.</p>
 <div class="pst-scrollable-table-container"><table class="table" id="tab-sound-perceptions">
 <caption><span class="caption-number">Table 16.3 </span><span class="caption-text">Sound Perceptions</span><a class="headerlink" href="#tab-sound-perceptions" title="Link to this table">#</a></caption>
 <colgroup>
@@ -987,8 +1206,8 @@ f_n = n\frac{v_{\rm wave}}{2L}, \qquad n = 1,2,3,\ldots
 </div>
 <p><em>Source: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-6-hearing">OpenStax, College Physics 2e, Table 17.4: Sound Perceptions</a>.</em></p>
 <p>The ear is more sensitive to frequencies between <span class="math notranslate nohighlight">\(2000-5000\ {\rm Hz}\)</span>, so that sounds in this range are perceived as being louder.  Sounds near the high- and low-frequency extremes of the hearing range seem even less loud because the ear is even less sensitive at those frequencies.</p>
-<p>When a violin plays a middle C, there is no mistaking it for a piano playing the same note.  The reason is that each instrument produces a distinct set of overtones along with the fundamental note being played. The perception of the combination of frequencies and intensities influence the <strong>tone quality</strong>, or more commonly the <strong>timbre</strong> of the sound.</p>
-<p>A unit called a <strong>phon</strong> is used to express loudness numerically.  Phons differ from decibels because the phon is a unit of <em>loudness perception</em>, wheres the decibel is a unit of physical intensity.  On the scale of phons, we need a higher decibel sound at lower frequencies to perceive it.  Sounds in the mid-range of frequencies (<span class="math notranslate nohighlight">\(2000-5000\ {\rm Hz}\)</span>) can have a lower decibel level and still be easily perceived.</p>
+<p>When a violin plays a middle C, there is no mistaking it for a piano playing the same note.  The reason is that each instrument produces a distinct set of overtones along with the fundamental note being played. The perception of the combination of frequencies and intensities influences the <strong>tone quality</strong>, or more commonly the <strong>timbre</strong> of the sound.</p>
+<p>A unit called a <strong>phon</strong> is used to express loudness numerically.  Phons differ from decibels because the phon is a unit of <em>loudness perception</em>, whereas the decibel is a unit of physical intensity.  On the scale of phons, we need a higher decibel sound at lower frequencies to perceive it.  Sounds in the mid-range of frequencies (<span class="math notranslate nohighlight">\(2000-5000\ {\rm Hz}\)</span>) can have a lower decibel level and still be easily perceived.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-7" name="sd-tab-set-2" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-7">
@@ -1012,17 +1231,17 @@ Conversational speech</label><div class="sd-tab-content docutils">
 </div>
 </div>
 <p>We do not often utilize our full range of hearing.  This is particularly true for frequencies <span class="math notranslate nohighlight">\(&gt;8000\ {\rm Hz}\)</span>, which are rare in the environment.  People can lose ability to hear such high frequencies and be unaware of it until tested.  A 40-phon hearing loss at all frequencies  allows a person to understand conversation, although it will seem very quiet.  A person with a 60-phon loss at all frequencies still will hear only the lowest frequencies and will not be able to understand speech unless it is much louder than normal.</p>
-<p>Hearing test are performed over a range of frequencies, usually from <span class="math notranslate nohighlight">\(250-8000\ {\rm Hz}\)</span>.  The hearing threshold is measured in <span class="math notranslate nohighlight">\(\rm dB\)</span> <em>relative to the normal threshold</em>, so that normal hearing registers at <span class="math notranslate nohighlight">\(0\ {\rm dB}\)</span> at all frequencies.  Hearing loss can be caused by noise typically shows a dip near the <span class="math notranslate nohighlight">\(4000\ {\rm Hz}\)</span> frequency, irrespective of the frequency that caused the loss and often affects both ears.  The most common type of hearing loss comes with age and is called <strong>presbycusis</strong> (literally <em>elder ear</em>).</p>
+<p>Hearing tests are performed over a range of frequencies, usually from <span class="math notranslate nohighlight">\(250-8000\ {\rm Hz}\)</span>.  The hearing threshold is measured in <span class="math notranslate nohighlight">\(\rm dB\)</span> <em>relative to the normal threshold</em>, so that normal hearing registers at <span class="math notranslate nohighlight">\(0\ {\rm dB}\)</span> at all frequencies.  Hearing loss caused by noise typically shows a dip near the <span class="math notranslate nohighlight">\(4000\ {\rm Hz}\)</span> frequency, irrespective of the frequency that caused the loss and often affects both ears.  The most common type of hearing loss comes with age and is called <strong>presbycusis</strong> (literally <em>elder ear</em>).</p>
 </section>
 <section id="the-hearing-mechanism">
 <h3><span class="section-number">16.3.4. </span>The Hearing Mechanism<a class="headerlink" href="#the-hearing-mechanism" title="Link to this heading">#</a></h3>
-<p>The sound wave tha impinges upon our ear is a pressure wave.  the ear is a transducer that converts sound waves into electrical never impulses similar to a microphone, although more sophisticated.  The ear is divided into three main parts:</p>
+<p>The sound wave that impinges upon our ear is a pressure wave.  The ear is a transducer that converts sound waves into electrical nerve impulses similar to a microphone, although more sophisticated.  The ear is divided into three main parts:</p>
 <ol class="arabic simple">
 <li><p>the outer ear or ear canal,</p></li>
 <li><p>the middle ear, which runs from the eardrum to the cochlea, and</p></li>
 <li><p>the inner ear, which is the cochlea itself.</p></li>
 </ol>
-<p>The body part referred to the ear is technically called the pinna.</p>
+<p>The body part referred to as the ear is technically called the pinna.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-9" name="sd-tab-set-3" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-9">
@@ -1056,10 +1275,72 @@ Waves and nerve signals</label><div class="sd-tab-content docutils">
 </div>
 </div>
 <p>The outer ear (or ear canal) carries sound to the recessed protected eardrum.  The air column in the ear canal resonates and is partially responsible for the sensitivity of the ear to sounds in the <span class="math notranslate nohighlight">\(2000-5000\ {\rm Hz}\)</span> range.</p>
-<p>The middle ear converts the sound into mechanical vibrations and applies these vibrations to the cochlea.  The lever system of the middle ear takes the force exerted on the eardrum by sound pressure variations, amplifies it, and transmits it to the inner ear via the oval window.  The pressure waves created in cochlea are approximately <span class="math notranslate nohighlight">\(40\times\)</span> greater than those impinging on the eardrum.</p>
-<p>Pressure waves moving through the cochlea cause the tectorial membrane to vibrate, rubbing cilia (i.e., hair cells), which stimulate nerves that send electrical signals to the brain.  The membrane resonates at different positions for different frequencies.  The complete operation of the cochlea is still not understood, but several mechanisms fro sending information to the brain are known to be involved.</p>
+<p>The middle ear converts the sound into mechanical vibrations and applies these vibrations to the cochlea.  The lever system of the middle ear takes the force exerted on the eardrum by sound pressure variations, amplifies it, and transmits it to the inner ear via the oval window.  The pressure waves created in the cochlea are approximately <span class="math notranslate nohighlight">\(40\times\)</span> greater than those impinging on the eardrum.</p>
+<p>Pressure waves moving through the cochlea cause the tectorial membrane to vibrate, rubbing cilia (i.e., hair cells), which stimulate nerves that send electrical signals to the brain.  The membrane resonates at different positions for different frequencies.  The complete operation of the cochlea is still not understood, but several mechanisms for sending information to the brain are known to be involved.</p>
 <p>There is a structure to the cilia and there are connections between nerve cells that perform signal processing before information is sent to the brain.  Intensity information is partly indicated by the number of nerve signals and by volleys of signals.  The brain processes the cochlear nerve signals to provide additional information such as source direction (based on time and intensity comparisons of sounds from both ears).</p>
-<p>Hearing losses can occur because of problems in the middle or inner ear.  Conductive losses in the middle ear can be partially overcome by sending sound vibrations to the cochlea through the skull.  HEar aids for this purpose usually press against the bone behind the ear, rather than simply amplifying the sound sent into the ear canal.  Damage to the nerves in the cochlea is not repairable, but amplification can partially compensate.  There is a risk that amplification will produce further damage.</p>
+<p>Hearing losses can occur because of problems in the middle or inner ear.  Conductive losses in the middle ear can be partially overcome by sending sound vibrations to the cochlea through the skull.  Hearing aids for this purpose usually press against the bone behind the ear, rather than simply amplifying the sound sent into the ear canal.  Damage to the nerves in the cochlea is not repairable, but amplification can partially compensate.  There is a risk that amplification will produce further damage.</p>
+</section>
+<section id="example-problem-a-tube-closed-at-one-end">
+<h3><span class="section-number">16.3.5. </span>Example Problem: A Tube Closed at One End<a class="headerlink" href="#example-problem-a-tube-closed-at-one-end" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: A Tube Closed at One End</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>A uniform air column is closed at one end and open at the other. Its fundamental frequency is <span class="math notranslate nohighlight">\(128\ {\rm Hz}\)</span> at an air temperature of <span class="math notranslate nohighlight">\(22^\circ{\rm C}\)</span>. Neglect the open-end correction. Determine <strong>(a)</strong> the tube length and <strong>(b)</strong> the frequency of its fourth overtone.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The closed end is a displacement node and the open end is a displacement antinode. The shortest standing-wave pattern that satisfies these boundaries occupies one quarter of a wavelength, which links the fundamental frequency to the tube length. Only odd harmonics satisfy the same boundaries, so finding the fourth overtone requires counting the allowed modes above the fundamental rather than using the fourth harmonic.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text"><strong>(a)</strong> The fundamental standing wave satisfies <span class="math notranslate nohighlight">\(L=\lambda_1/4\)</span>. Combining this condition with <span class="math notranslate nohighlight">\(v_{\rm wave}=f_1\lambda_1\)</span> and solving symbolically for the length gives</p>
+<div class="math notranslate nohighlight">
+\[L=\frac{v_{\rm wave}}{4f_1}=\frac{331\ {\rm m/s}}{4f_1}\sqrt{\frac{T}{273\ {\rm K}}}.\]</div>
+<p class="sd-card-text">The air temperature corresponds to approximately <span class="math notranslate nohighlight">\(295\ {\rm K}\)</span>, so substituting the temperature and measured frequency gives</p>
+<div class="math notranslate nohighlight">
+\[L=\frac{331\ {\rm m/s}}{4(128\ {\rm Hz})}\sqrt{\frac{295\ {\rm K}}{273\ {\rm K}}}\approx0.672\ {\rm m}.\]</div>
+<p class="sd-card-text"><strong>(b)</strong> The permitted frequencies are <span class="math notranslate nohighlight">\(f_n=nf_1\)</span> for <span class="math notranslate nohighlight">\(n=1,3,5,7,9,\ldots\)</span>. The fourth overtone is the fourth permitted mode above the fundamental, so its harmonic number is nine and its frequency is</p>
+<div class="math notranslate nohighlight">
+\[f_9=9f_1=9(128\ {\rm Hz})\approx1.15\times10^3\ {\rm Hz}.\]</div>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The idealized tube is <span class="math notranslate nohighlight">\(0.672\ {\rm m}\)</span> long, and its fourth overtone has a frequency of <span class="math notranslate nohighlight">\(1.15\ {\rm kHz}\)</span>. Four tube lengths give a wavelength of about <span class="math notranslate nohighlight">\(2.69\ {\rm m}\)</span>, consistent with a low fundamental pitch. The overtone is an odd multiple of the fundamental, as required by the unequal end conditions.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns">OpenStax, College Physics 2e, Example 17.5</a>.</em></p>
+</section>
+<section id="example-problem-reading-equal-loudness-contours">
+<h3><span class="section-number">16.3.6. </span>Example Problem: Reading Equal-Loudness Contours<a class="headerlink" href="#example-problem-reading-equal-loudness-contours" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: Reading Equal-Loudness Contours</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Use the equal-loudness graph below to estimate <strong>(a)</strong> the loudness level of a <span class="math notranslate nohighlight">\(100\ {\rm Hz}\)</span> sound at <span class="math notranslate nohighlight">\(80\ {\rm dB}\)</span> SPL, <strong>(b)</strong> the sound pressure level of a <span class="math notranslate nohighlight">\(4000\ {\rm Hz}\)</span> sound at <span class="math notranslate nohighlight">\(70\)</span> phons, and <strong>(c)</strong> the sound pressure level at <span class="math notranslate nohighlight">\(8000\ {\rm Hz}\)</span> that sounds as loud as a <span class="math notranslate nohighlight">\(200\ {\rm Hz}\)</span> sound at <span class="math notranslate nohighlight">\(60\ {\rm dB}\)</span> SPL. Report approximate graph readings.</p>
+</div></blockquote>
+<figure class="align-default" id="fig-example-equal-loudness">
+<img alt="Equal-loudness contours with frequency on a logarithmic horizontal axis and sound pressure level in decibels on the vertical axis; each contour is labeled in phons." class="custom-wide-figure" src="../_images/EqualLoudness_Contours.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 16.18 </span><span class="caption-text"><strong>Graph for the equal-loudness example.</strong> Follow a labeled contour to compare sounds with the same loudness level. This is the chapter’s custom equal-loudness graph, reused here so the problem can be attempted with the solution closed. The graph’s provenance and model description are retained in the main-text caption.</span><a class="headerlink" href="#fig-example-equal-loudness" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">An equal-loudness contour connects frequency and sound pressure level combinations that have the same loudness level. We first locate the supplied frequency and level, identify the corresponding contour, and then follow that contour to another frequency when needed. The graph supplies a perceptual relationship that cannot be replaced by the decibel intensity formula.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text"><strong>(a)</strong> The point at <span class="math notranslate nohighlight">\(100\ {\rm Hz}\)</span> and <span class="math notranslate nohighlight">\(80\ {\rm dB}\)</span> SPL lies close to the contour labeled <span class="math notranslate nohighlight">\(60\)</span> phons. Interpolating more finely than the plotted contour spacing would imply unwarranted precision, so the loudness level is approximately <span class="math notranslate nohighlight">\(60\)</span> phons.</p>
+<p class="sd-card-text"><strong>(b)</strong> The <span class="math notranslate nohighlight">\(70\)</span>-phon contour passes through <span class="math notranslate nohighlight">\(70\ {\rm dB}\)</span> SPL at the reference frequency of <span class="math notranslate nohighlight">\(1000\ {\rm Hz}\)</span>. Following that same contour to <span class="math notranslate nohighlight">\(4000\ {\rm Hz}\)</span> gives approximately <span class="math notranslate nohighlight">\(67\ {\rm dB}\)</span> SPL.</p>
+<p class="sd-card-text"><strong>(c)</strong> The point at <span class="math notranslate nohighlight">\(200\ {\rm Hz}\)</span> and <span class="math notranslate nohighlight">\(60\ {\rm dB}\)</span> SPL lies close to the <span class="math notranslate nohighlight">\(50\)</span>-phon contour. Following that contour to <span class="math notranslate nohighlight">\(8000\ {\rm Hz}\)</span> gives approximately <span class="math notranslate nohighlight">\(60\ {\rm dB}\)</span> SPL. These readings are estimates to within several decibels or phons, rather than precise numerical evaluations.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The approximate answers are <strong>(a)</strong> <span class="math notranslate nohighlight">\(60\)</span> phons, <strong>(b)</strong> <span class="math notranslate nohighlight">\(67\ {\rm dB}\)</span> SPL, and <strong>(c)</strong> <span class="math notranslate nohighlight">\(60\ {\rm dB}\)</span> SPL. The lower required level near <span class="math notranslate nohighlight">\(4000\ {\rm Hz}\)</span> agrees with the ear’s greater sensitivity there. The similar levels in part (c) are consistent with the two frequencies lying on opposite sides of the contour’s minimum. These results refer to the custom graph shown here.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-6-hearing">OpenStax, College Physics 2e, Example 17.6</a>.</em></p>
 </section>
 </section>
 <section id="doppler-effect-and-ultrasound">
@@ -1072,13 +1353,27 @@ Waves and nerve signals</label><div class="sd-tab-content docutils">
 <li><p>The faster the ambulance moves, the greater the shift.</p></li>
 </ul>
 <p>We also hear this characteristic shift in frequency for passing racecars, airplanes, and trains.</p>
-<p>The Doppler effect is an alteration in the <em>observed</em> frequency of a sound due to the motion of either the source or the observer. The effect is easily noticed for a stationary source and moving observer.  For example, if you ride train past a stationary warning bell, you will hear the bell’s frequency shift from high to low as you pass by.</p>
-<p>The actual change in frequency due to <em>relative</em> motion of source and observer is called a <strong>Doppler shift</strong>, which was named after <a class="reference external" href="https://en.wikipedia.org/wiki/Christian_Doppler">Christian Johann Doppler</a>.  Doppler had musicians play on a moving train car and also play standing next to the train tracks as a train passed by.  There music was observed both on and off the train, and changes in frequency were measured.</p>
+<p>The Doppler effect is an alteration in the <em>observed</em> frequency of a sound due to the motion of either the source or the observer. The effect is easily noticed for a stationary source and moving observer.  For example, if you ride a train past a stationary warning bell, you will hear the bell’s frequency shift from high to low as you pass by.</p>
+<p>The actual change in frequency due to <em>relative</em> motion of source and observer is called a <strong>Doppler shift</strong>, which was named after <a class="reference external" href="https://en.wikipedia.org/wiki/Christian_Doppler">Christian Johann Doppler</a>.  Doppler had musicians play on a moving train car and also play standing next to the train tracks as a train passed by.  Their music was observed both on and off the train, and changes in frequency were measured.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Why would an experiment comparing musicians on a moving train with stationary musicians use listeners both on the train and beside the track?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The two listening positions allow comparisons between a stationary observer hearing a moving source and an observer traveling with the source. Musicians and listeners moving together hear no shift relative to one another, whereas a trackside listener hears approach and recession shifts. The comparison isolates the effect of motion from the pitch produced by the musicians.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, College Physics 2e, Section 17.4</a>.</em></p>
+</div>
 <p><em>What causes the Doppler shift?</em></p>
 <p>Consider the sound waves emitted by stationary and moving sources in a stationary air mass.  Each disturbance (i.e., sound wave) spreads out spherically from the point where the sound was emitted.</p>
-<p>If the source is stationary, then all of the spheres representing the air compressions in the sound wave centered on the same oint, and the stationary observers on either side see the same wavelength and frequency as emitted by the source.</p>
-<p>If the source is moving, then the situation is different.  Each compression of the air moves out in e a sphere from the point where it was emitted, but the point of emission moves.  This moving emission point causes the air compressions to be closer together on one side and farther apart on the other.  Thus the wavelength is shorter in the direction the source is moving, and longer in the opposite direction.</p>
-<p>If the observers move, the frequency at which they receive the compressions changes.  the observe moving toward the source receives them at higher frequency, and the person moving away from the source receives them at a lower frequency.</p>
+<p>If the source is stationary, then all of the spheres representing the air compressions in the sound wave are centered on the same point, and the stationary observers on either side see the same wavelength and frequency as emitted by the source.</p>
+<p>If the source is moving, then the situation is different.  Each compression of the air moves out in a sphere from the point where it was emitted, but the point of emission moves.  This moving emission point causes the air compressions to be closer together on one side and farther apart on the other.  Thus the wavelength is shorter in the direction the source is moving, and longer in the opposite direction.</p>
+<p>If the observers move, the frequency at which they receive the compressions changes.  The observer moving toward the source receives them at higher frequency, and the person moving away from the source receives them at a lower frequency.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-12" name="sd-tab-set-4" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-12">
@@ -1098,7 +1393,7 @@ Stationary Source</label><div class="sd-tab-content docutils">
     Your browser does not support the HTML5 video element.
 </video>
 </div><figcaption>
-<p><span class="caption-number">Fig. 16.18 </span><span class="caption-text"><strong>Sound waves from a stationary source.</strong> A stationary car emits spherical sound waves, represented by expanding circular wavefronts. Because the source and both observers are stationary, the wavefronts are equally spaced in all directions. Observers X and Y detect the same number of wavefronts during a three-second interval and therefore hear the same frequency. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.13</a>.</span><a class="headerlink" href="#fig-doppler-stationary-waves" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.19 </span><span class="caption-text"><strong>Sound waves from a stationary source.</strong> A stationary car emits spherical sound waves, represented by expanding circular wavefronts. Because the source and both observers are stationary, the wavefronts are equally spaced in all directions. Observers X and Y detect the same number of wavefronts during a three-second interval and therefore hear the same frequency. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.13</a>.</span><a class="headerlink" href="#fig-doppler-stationary-waves" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1120,7 +1415,7 @@ Moving Source</label><div class="sd-tab-content docutils">
     Your browser does not support the HTML5 video element.
 </video>
 </div><figcaption>
-<p><span class="caption-number">Fig. 16.19 </span><span class="caption-text"><strong>Doppler effect from a moving source.</strong> As the car moves to the right, each successive sound wave expands from a different emission point. The wavefronts become compressed ahead of the car and spread farther apart behind it. Observer Y detects more wavefronts per second and hears a higher frequency, while observer X detects fewer wavefronts and hears a lower frequency. The wave speed through the stationary air remains unchanged. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.14</a>.</span><a class="headerlink" href="#fig-doppler-moving-source-waves" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.20 </span><span class="caption-text"><strong>Doppler effect from a moving source.</strong> As the car moves to the right, each successive sound wave expands from a different emission point. The wavefronts become compressed ahead of the car and spread farther apart behind it. Observer Y detects more wavefronts per second and hears a higher frequency, while observer X detects fewer wavefronts and hears a lower frequency. The wave speed through the stationary air remains unchanged. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.14</a>.</span><a class="headerlink" href="#fig-doppler-moving-source-waves" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1142,35 +1437,49 @@ Moving Observers</label><div class="sd-tab-content docutils">
     Your browser does not support the HTML5 video element.
 </video>
 </div><figcaption>
-<p><span class="caption-number">Fig. 16.20 </span><span class="caption-text"><strong>Doppler effect from moving observers.</strong> The stationary car produces equally spaced wavefronts that propagate through the surrounding air. Observer X moves away from the source and encounters fewer wavefronts per second, producing a lower detected frequency. Observer Y moves toward the source and encounters more wavefronts per second, producing a higher detected frequency. Unlike a moving source, moving observers do not change the wavelength in the air. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.15</a>.</span><a class="headerlink" href="#fig-doppler-moving-observers-waves" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.21 </span><span class="caption-text"><strong>Doppler effect from moving observers.</strong> The stationary car produces equally spaced wavefronts that propagate through the surrounding air. Observer X moves away from the source and encounters fewer wavefronts per second, producing a lower detected frequency. Observer Y moves toward the source and encounters more wavefronts per second, producing a higher detected frequency. Unlike a moving source, moving observers do not change the wavelength in the air. Adapted from: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, <em>College Physics 2e</em>, Figure 17.15</a>.</span><a class="headerlink" href="#fig-doppler-moving-observers-waves" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
 </div>
 <p>We know that wavelength and frequency are related (i.e., <span class="math notranslate nohighlight">\(v_{\rm wave} = f\lambda\)</span>).  The sound moves in a medium and has the same speed <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> in that medium whether the source is moving or not.</p>
 <ul class="simple">
-<li><p>The frequency observer Y (in Figure <a class="reference internal" href="#fig-doppler-moving-source-waves"><span class="std std-numref">16.19</span></a>) receives must be higher because she receives a shorter wavelength. Similarly, observer X receives a longer wavelength, and thus it has a lower frequency.</p></li>
-<li><p>The frequency observer Y (in Figure <a class="reference internal" href="#fig-doppler-moving-observers-waves"><span class="std std-numref">16.20</span></a>) receives must also be higher because she is moving <em>towards</em> the source, and a lower frequency is observed by observer X because he is moving <em>away</em> from the source.</p></li>
+<li><p>The frequency observer Y (in Figure <a class="reference internal" href="#fig-doppler-moving-source-waves"><span class="std std-numref">16.20</span></a>) receives must be higher because she receives a shorter wavelength. Similarly, observer X receives a longer wavelength, and thus it has a lower frequency.</p></li>
+<li><p>The frequency observer Y (in Figure <a class="reference internal" href="#fig-doppler-moving-observers-waves"><span class="std std-numref">16.21</span></a>) receives must also be higher because she is moving <em>towards</em> the source, and a lower frequency is observed by observer X because he is moving <em>away</em> from the source.</p></li>
 </ul>
-<p>In general, the relative motion of the source and observer toward on another increases the received frequency. The relative motion away from the source decreases frequency.  The effect is more pronounced at high speed.</p>
+<p>In general, the relative motion of the source and observer toward one another increases the received frequency. The relative motion away from the source decreases frequency.  The effect is more pronounced at high speed.</p>
 <div class="note admonition">
 <p class="admonition-title">The Doppler Effect</p>
 <p>The Doppler effect not only occurs for sound but for any wave when there is relative motion between the observer and the source.</p>
 <p>There are Doppler shifts in the frequency of sound, light, and water waves.  Doppler shifts can be used to determine the relative velocity, such as when ultrasound is reflected from blood in a medical diagnostic.</p>
 </div>
-<p>For a stationary observer and a moving source, the frequency <span class="math notranslate nohighlight">\(f_{\rm obs}\)</span> received by the observer is determine by</p>
-<div class="amsmath math notranslate nohighlight" id="equation-f2cde39b-4a3b-413b-947a-52d624312637">
-<span class="eqno">(16.12)<a class="headerlink" href="#equation-f2cde39b-4a3b-413b-947a-52d624312637" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>For a stationary observer and a moving source, the frequency <span class="math notranslate nohighlight">\(f_{\rm obs}\)</span> received by the observer is determined by</p>
+<div class="amsmath math notranslate nohighlight" id="equation-ecf2328e-28cb-4805-95aa-17442b3b3f4d">
+<span class="eqno">(16.12)<a class="headerlink" href="#equation-ecf2328e-28cb-4805-95aa-17442b3b3f4d" title="Permalink to this equation">#</a></span>\[\begin{align}
 f_{\rm obs} = f_s\left(\frac{v_{\rm wave}}{v_{\rm wave} \pm v_s}\right),
 \end{align}\]</div>
-<p>where <span class="math notranslate nohighlight">\(f_s\)</span> is the frequency of the source, <span class="math notranslate nohighlight">\(v_s\)</span> is the speed of the source along a a line joining the source and observer (i.e., line-of-sight), and <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the speed of sound.</p>
+<p>where <span class="math notranslate nohighlight">\(f_s\)</span> is the frequency of the source, <span class="math notranslate nohighlight">\(v_s\)</span> is the speed of the source along a line joining the source and observer (i.e., line-of-sight), and <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the speed of sound.</p>
 <p>The minus sign is used for motion <em>toward</em> the observer and the <em>plus</em> sign for motion away from the observer.  This accounts for the appropriate shifts up and down in frequency.  Note that a greater speed of the source <span class="math notranslate nohighlight">\(v_s\)</span> produces a very different ratio of speeds and thus a larger change in the frequency.</p>
-<p>For a stationary source and moving observer, the frequency recieved by the observer <span class="math notranslate nohighlight">\(f_{\rm obs}\)</span> is given by</p>
-<div class="amsmath math notranslate nohighlight" id="equation-48cc290f-d0b3-4b4a-b375-6c72d4e1765b">
-<span class="eqno">(16.13)<a class="headerlink" href="#equation-48cc290f-d0b3-4b4a-b375-6c72d4e1765b" title="Permalink to this equation">#</a></span>\[\begin{align}
-f_{\rm obs} = f_s\left(\frac{v_{\rm wave} \pm v_s}{v_{\rm wave}}\right).
+<p>For a stationary source and moving observer, the frequency received by the observer <span class="math notranslate nohighlight">\(f_{\rm obs}\)</span> is given by</p>
+<div class="amsmath math notranslate nohighlight" id="equation-32251091-18b1-4567-b2cb-dfbbad116bdd">
+<span class="eqno">(16.13)<a class="headerlink" href="#equation-32251091-18b1-4567-b2cb-dfbbad116bdd" title="Permalink to this equation">#</a></span>\[\begin{align}
+f_{\rm obs} = f_s\left(\frac{v_{\rm wave} \pm v_{\rm obs}}{v_{\rm wave}}\right).
 \end{align}\]</div>
-<p>Here the plus sign is for motion toward the source, and the minus is for motion away from the source.</p>
+<p>Here <span class="math notranslate nohighlight">\(v_{\rm obs}\)</span> is the observer’s speed relative to the medium along the line joining source and observer. The plus sign is for motion toward the source, and the minus is for motion away from the source.</p>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Describe a situation in which a Doppler shift could provide useful information while driving or walking near traffic.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">An approaching siren has a higher observed pitch than the same siren receding from the listener. Its pitch change as the vehicle passes can therefore provide a cue about its motion. This is only a cue: real sirens also change their emitted pitch, and the sound alone does not determine the vehicle’s exact location or speed.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, College Physics 2e, Section 17.4</a>.</em></p>
+</div>
 </section>
 <section id="ultrasound-in-medical-therapy">
 <h3><span class="section-number">16.4.2. </span>Ultrasound in Medical Therapy<a class="headerlink" href="#ultrasound-in-medical-therapy" title="Link to this heading">#</a></h3>
@@ -1181,13 +1490,13 @@ f_{\rm obs} = f_s\left(\frac{v_{\rm wave} \pm v_s}{v_{\rm wave}}\right).
 <p>Even for light, we can never observe details significantly smaller than the wavelength of our probe.  For example, we need high frequency x-rays to probe the structure between atoms because the atoms are so small compared with the wavelength of visible light.</p>
 </div>
 <p>Ultrasound carries energy that can be absorbed by the medium carrying it, which can also produce effects that vary with intensity.  When focused to <span class="math notranslate nohighlight">\(10^3-10^5\ {\rm W/m^2}\)</span>, ultrasound can be used to shatter gallstones or pulverize cancerous tissue.  Such high intensity sound can damage individual cells by causing their protoplasm to stream inside them which can alter their permeability or rupture the cell walls through <em>cavitation</em>.</p>
-<p>Cavitation is the creation of vapor cavities in a fluid, where the longitudinal vibrations in ultra sound alternately compress and expand the medium.  At sufficient amplitudes, the expansion separates the molecules.  Most cavitation damage is done when the cavities collapse, which can produce even greater shock pressures.</p>
+<p>Cavitation is the creation of vapor cavities in a fluid, where the longitudinal vibrations in ultrasound alternately compress and expand the medium.  At sufficient amplitudes, the expansion separates the molecules.  Most cavitation damage is done when the cavities collapse, which can produce even greater shock pressures.</p>
 <p>Most of the energy carried by high-intensity ultrasound in tissue is converted to thermal energy.  Intensities of <span class="math notranslate nohighlight">\(10^3-10^4\ {\rm W/m^2}\)</span> are commonly used for deep-heat treatments called <em>ultrasound diathermy</em>.  In both athletics and physical therapy, ultrasound diathermy is most often applied to injured or overworked muscles to relieve pain and improve flexibility.  Skill is needed to avoid “bone burns” and other tissue damage caused by overheating and cavitation.</p>
 <p>In some instances, you may encounter a different decibel scale called the sound <em>pressure level</em>, when ultrasound travels in water or in biological tissues.  On this scale, you would quote <span class="math notranslate nohighlight">\(60-70\ {\rm dB}\)</span> higher for the sound intensity level <span class="math notranslate nohighlight">\(\beta\)</span>.</p>
 </section>
 <section id="ultrasound-in-medical-diagnostics">
 <h3><span class="section-number">16.4.3. </span>Ultrasound in Medical Diagnostics<a class="headerlink" href="#ultrasound-in-medical-diagnostics" title="Link to this heading">#</a></h3>
-<p>When used for imaging, ultrasonic waves are emitted from a transducer, which is a crystal that undergoes the piezoelectric effect.  Piezoelectrics are substances that change their voltage with physical deformation (e.g., expansion or contraction of the substance) caused by the vibration of the crystal.  These high-frequency vibrations are transmitted into any tissue in contact with the transducer.</p>
+<p>When used for imaging, ultrasonic waves are emitted from a transducer, which is a crystal that undergoes the piezoelectric effect.  Piezoelectrics are substances that change their voltage with physical deform ation (e.g., expansion or contraction of the substance) caused by the vibration of the crystal.  These high-frequency vibrations are transmitted into any tissue in contact with the transducer.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-15" name="sd-tab-set-5" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-15">
@@ -1195,7 +1504,7 @@ Ultrasonic Surgery</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-ultrasonic-surgical-aspirator">
 <img alt="Realistic cross-section of the skull and brain showing an ultrasonic surgical probe in contact with a tumor." class="custom-wide-figure" src="../_images/UltrasonicAspirator_BrainTumor.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.21 </span><span class="caption-text"><strong>Ultrasonic removal of a brain tumor.</strong> A surgical probe oscillates at approximately <span class="math notranslate nohighlight">\(23\ {\rm kHz}\)</span> with sufficient amplitude to fragment tumor tissue on contact. The resulting debris is removed through suction. The intense vibrations can produce cavitation and localized shock waves that help break apart the tissue. <em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Figure 17.41</a>.</em></span><a class="headerlink" href="#fig-ultrasonic-surgical-aspirator" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.22 </span><span class="caption-text"><strong>Ultrasonic removal of a brain tumor.</strong> A surgical probe oscillates at approximately <span class="math notranslate nohighlight">\(23\ {\rm kHz}\)</span> with sufficient amplitude to fragment tumor tissue on contact. The resulting debris is removed through suction. The intense vibrations can produce cavitation and localized shock waves that help break apart the tissue. <em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Figure 17.41</a>.</em></span><a class="headerlink" href="#fig-ultrasonic-surgical-aspirator" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1205,18 +1514,18 @@ Kidney Stone Lithotripsy</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-ultrasound-kidney-stone-lithotripsy">
 <img alt="Realistic cross-section of a kidney showing acoustic shock waves from an external lithotripter converging on a kidney stone and breaking it into smaller fragments." class="custom-wide-figure" src="../_images/ShockWaveLithotripsy_KidneyStone.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.22 </span><span class="caption-text"><strong>Breaking apart kidney stones with focused shock waves.</strong> During extracorporeal shock-wave lithotripsy, an external device delivers high-intensity acoustic pressure pulses through the body. The waves converge on a kidney stone, concentrating their energy and breaking it into smaller fragments that can pass through the urinary tract. Unlike the surgical probe in the previous tab, this procedure does not require direct contact with the stone. <em>Related discussion: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Section 17.7</a>.</em></span><a class="headerlink" href="#fig-ultrasound-kidney-stone-lithotripsy" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.23 </span><span class="caption-text"><strong>Breaking apart kidney stones with focused shock waves.</strong> During extracorporeal shock-wave lithotripsy, an external device delivers high-intensity acoustic pressure pulses through the body. The waves converge on a kidney stone, concentrating their energy and breaking it into smaller fragments that can pass through the urinary tract. Unlike the surgical probe in the previous tab, this procedure does not require direct contact with the stone. <em>Related discussion: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Section 17.7</a>.</em></span><a class="headerlink" href="#fig-ultrasound-kidney-stone-lithotripsy" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
 </div>
-<p>If a pressure is applied to the crystal (in the forma of a wave reflected off tissue layers), a voltage is produces which can be recorded.  The crystal acts as both a transmitter and receiver of sound.  Ultrasound is also partially absorbed by tissue on its journey away from the transducer and on its return.  From the time between when the original signal is sent and when the reflections between media are received, the nature and position of each boundary between tissues and organs may be deduced.</p>
-<p>Reflections at boundaries between two media occur because of differences in the *<em>acoustic impedance</em> <span class="math notranslate nohighlight">\(Z\)</span> of reach substance.  Impedance is defined mathematically as</p>
-<div class="amsmath math notranslate nohighlight" id="equation-ed121221-5f4b-4609-8dab-b2ac3c7f0867">
-<span class="eqno">(16.14)<a class="headerlink" href="#equation-ed121221-5f4b-4609-8dab-b2ac3c7f0867" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>If a pressure is applied to the crystal (in the form of a wave reflected off tissue layers), a voltage is produced which can be recorded.  The crystal acts as both a transmitter and receiver of sound.  Ultrasound is also partially absorbed by tissue on its journey away from the transducer and on its return.  From the time between when the original signal is sent and when the reflections between media are received, the nature and position of each boundary between tissues and organs may be deduced.</p>
+<p>Reflections at boundaries between two media occur because of differences in the <strong>acoustic impedance</strong> <span class="math notranslate nohighlight">\(Z\)</span> of each substance.  Impedance is defined mathematically as</p>
+<div class="amsmath math notranslate nohighlight" id="equation-c41840b0-6d38-4312-817a-cd2ee545fe65">
+<span class="eqno">(16.14)<a class="headerlink" href="#equation-c41840b0-6d38-4312-817a-cd2ee545fe65" title="Permalink to this equation">#</a></span>\[\begin{align}
 Z = \rho v_{\rm wave},
 \end{align}\]</div>
-<p>where <span class="math notranslate nohighlight">\(\rho\)</span> is the density of the medium (in <span class="math notranslate nohighlight">\(\rm kg/m^3\)</span>) and <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the speed of sound through the medium (in <span class="math notranslate nohighlight">\(\rm m/s\)</span>).  The units of acoustic impedance is <span class="math notranslate nohighlight">\(\rm kg/(m^2\cdot s)\)</span>.</p>
+<p>where <span class="math notranslate nohighlight">\(\rho\)</span> is the density of the medium (in <span class="math notranslate nohighlight">\(\rm kg/m^3\)</span>) and <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the speed of sound through the medium (in <span class="math notranslate nohighlight">\(\rm m/s\)</span>).  The units of acoustic impedance are <span class="math notranslate nohighlight">\(\rm kg/(m^2\cdot s)\)</span>.</p>
 <div class="pst-scrollable-table-container"><table class="table" id="tab-ultrasound-acoustic-impedance">
 <caption><span class="caption-number">Table 16.4 </span><span class="caption-text">Density, speed of ultrasound, and acoustic impedance for selected materials.</span><a class="headerlink" href="#tab-ultrasound-acoustic-impedance" title="Link to this table">#</a></caption>
 <colgroup>
@@ -1273,14 +1582,14 @@ Z = \rho v_{\rm wave},
 </div>
 <p><em>Source: <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Table 17.5</a>.</em></p>
 <p>At the boundary between media of different acoustic impedances, some of the wave energy is reflected and some is transmitted.  The greater the <em>difference</em> in acoustic impedance between the two media, the greater the reflection and the smaller the transmission.</p>
-<p>The <strong>intensity reflection coefficient</strong> <span class="math notranslate nohighlight">\(a\)</span> is defined as the ratio of the intensity of the reflected wave relative to the incident (transmitted) wave, or</p>
-<div class="amsmath math notranslate nohighlight" id="equation-aa24b3c8-4808-412f-853b-253f484cbfaf">
-<span class="eqno">(16.15)<a class="headerlink" href="#equation-aa24b3c8-4808-412f-853b-253f484cbfaf" title="Permalink to this equation">#</a></span>\[\begin{align}
+<p>The <strong>intensity reflection coefficient</strong> <span class="math notranslate nohighlight">\(a\)</span> is defined as the ratio of the intensity of the reflected wave relative to the incident wave, or</p>
+<div class="amsmath math notranslate nohighlight" id="equation-2db255f7-c061-4206-b9fb-f982fec9d13e">
+<span class="eqno">(16.15)<a class="headerlink" href="#equation-2db255f7-c061-4206-b9fb-f982fec9d13e" title="Permalink to this equation">#</a></span>\[\begin{align}
 a = \frac{\left(Z_2-Z_1\right)^2}{\left(Z_2+Z_1\right)^2},
 \end{align}\]</div>
-<p>where <span class="math notranslate nohighlight">\(Z_1\)</span> and <span class="math notranslate nohighlight">\(Z_2\)</span> are the acoustic impedance of the two media at the boundary. A reflection coefficient of zero occurs when the acoustic impedances of the two media are the same.</p>
+<p>where <span class="math notranslate nohighlight">\(Z_1\)</span> and <span class="math notranslate nohighlight">\(Z_2\)</span> are the acoustic impedances of the two media at the boundary. A reflection coefficient of zero occurs when the acoustic impedances of the two media are the same.</p>
 <p>An impedance “match” (i.e., no reflection) provides an efficient coupling of sound energy from one medium to another. The image formed in an ultrasound is made by tracking reflections and mapping the intensity of the reflected sound waves in a 2D plane.</p>
-<p>The application of ultrasound in medical diagnostics have produced many benefits with no known risks.  Diagnostic intensities are too low (<span class="math notranslate nohighlight">\({\sim}10^{-2}\ {\rm W/m^2}\)</span>) to cause thermal damage.  Ultrasound has been used for several decades and detailed follow-up do not show evidence of ill effects.</p>
+<p>The application of ultrasound in medical diagnostics has produced many benefits with no known risks.  Diagnostic intensities are too low (<span class="math notranslate nohighlight">\({\sim}10^{-2}\ {\rm W/m^2}\)</span>) to cause thermal damage.  Ultrasound has been used for several decades and detailed follow-up studies do not show evidence of ill effects.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-17" name="sd-tab-set-6" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-17">
@@ -1288,7 +1597,7 @@ Echo Detection</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-ultrasound-echo-detection">
 <img alt="Side-by-side illustration of an ultrasound transducer scanning a fetus and a graph of four reflected-intensity peaks versus time." class="custom-wide-figure" src="../_images/UltrasoundEchoes_SideBySide.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.23 </span><span class="caption-text"><strong>Measuring echoes with ultrasound.</strong> The transducer emits short ultrasound pulses and detects echoes reflected by boundaries between tissues. The graph shows the reflected intensity, <span class="math notranslate nohighlight">\(I_r\)</span>, as a function of echo return time, <span class="math notranslate nohighlight">\(t\)</span>. Later echoes correspond to greater depths because sound must travel to the reflecting boundary and back. The plotted echo times and intensities are illustrative. <em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Figure 17.42</a>.</em></span><a class="headerlink" href="#fig-ultrasound-echo-detection" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.24 </span><span class="caption-text"><strong>Measuring echoes with ultrasound.</strong> The transducer emits short ultrasound pulses and detects echoes reflected by boundaries between tissues. The graph shows the reflected intensity, <span class="math notranslate nohighlight">\(I_r\)</span>, as a function of echo return time, <span class="math notranslate nohighlight">\(t\)</span>. Later echoes correspond to greater depths because sound must travel to the reflecting boundary and back. The plotted echo times and intensities are illustrative. <em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Figure 17.42</a>.</em></span><a class="headerlink" href="#fig-ultrasound-echo-detection" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1298,22 +1607,22 @@ Ultrasound Imaging</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-fetal-ultrasound-imaging">
 <img alt="Side-by-side clinical ultrasound images. Left: a clinician holds an ultrasound transducer against a pregnant patient's abdomen while viewing an ultrasound monitor. Right: an authentic grayscale sonogram showing a fetus at 13 weeks and 6 days." class="custom-wide-figure" src="../_images/FetalUltrasound_ClinicalAndScan.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.24 </span><span class="caption-text"><strong>Fetal ultrasound imaging.</strong> (a) A clinician moves an ultrasound transducer across a patient’s abdomen to examine the developing fetus. The transducer emits short ultrasound pulses and detects echoes reflected by boundaries between tissues. (b) An actual ultrasound image of a fetus at approximately 14 weeks of pregnancy. The return time of each echo determines its depth, while the strength of the reflected signal contributes to the grayscale image.  <em>Image credits:</em> (a) <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg">Ricmart 01, <em>Midwife check-up</em></a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; (b) <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Fetus_in_Utero.jpg">Erereony (Erere Onyeugbo), <em>Fetus in Utero</em></a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Original images resized and arranged side by side. Composite licensed under CC BY-SA 4.0.</span><a class="headerlink" href="#fig-fetal-ultrasound-imaging" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.25 </span><span class="caption-text"><strong>Fetal ultrasound imaging.</strong> (a) A clinician moves an ultrasound transducer across a patient’s abdomen to examine the developing fetus. The transducer emits short ultrasound pulses and detects echoes reflected by boundaries between tissues. (b) An actual ultrasound image of a fetus at approximately 14 weeks of pregnancy. The return time of each echo determines its depth, while the strength of the reflected signal contributes to the grayscale image.  <em>Image credits:</em> (a) <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg">Ricmart 01, <em>Midwife check-up</em></a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; (b) <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Fetus_in_Utero.jpg">Erereony (Erere Onyeugbo), <em>Fetus in Utero</em></a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Original images resized and arranged side by side. Composite licensed under CC BY-SA 4.0.</span><a class="headerlink" href="#fig-fetal-ultrasound-imaging" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
 </div>
 <p>The most common ultrasound applications involve a speaker-microphone that broadcasts a directional beam which can be swept across the area of interest.  This is accompanied by having multiple ultrasound sources in the probe’s head.  These are phased to constructively interfere in a given adjustable direction.  Echoes are measured as a function of position as well as depth.  A computer then constructs an image that reveals the shape and density of internal structures.</p>
 <p><em>How much detail can ultrasound reveal?</em></p>
-<p>Low-cost systems produce limited detail, where more advanced systems can produce more detail as is the case for 3D imaging.  Ultrasound today is commonly used in prenatal care, where such imaging can be used to see if the fetus is developing at a normal rate, and help determine if any serious problems occur early in the pregnancy.  Ultrasound is also used to image the chambers of the heart and the flow of blood within the beating heart using the <em>Doppler effect</em> (echocardiology).</p>
+<p>Low-cost systems produce limited detail, where more advanced systems can produce more detail as is the case for 3D imaging.  Ultrasound today is commonly used in prenatal care, where such imaging can be used to see if the fetus is developing at a normal rate, and help determine if any serious problems occur early in the pregnancy.  Ultrasound is also used to image the chambers of the heart and the flow of blood within the beating heart using the <em>Doppler effect</em> (echocardiography).</p>
 <p>Whenever a wave is used as a probe, it is difficult to detect features smaller than its wavelength <span class="math notranslate nohighlight">\(\lambda\)</span>.  Abdominal scans may use a <span class="math notranslate nohighlight">\(7\ {\rm MHz}\)</span> frequency (recall that <span class="math notranslate nohighlight">\(v_{\rm wave} = 1540\ {\rm m/s}\)</span> in tissue), so the wavelength limit would be</p>
 <div class="math notranslate nohighlight">
 \[ \lambda = \frac{v_{\rm wave}}{f} = \frac{1540\ {\rm m/s}}{7\times 10^6\ {\rm Hz}} = 2.2 \times 10^{-4}\ {\rm m} = 0.22\ {\rm mm}. \]</div>
-<p>In practice, 1-<span class="math notranslate nohighlight">\({\rm mm}\)</span> detail is attainable, which is sufficient for many purposes.  Higher frequency ultrasound would allow greater detail, but it does not penetrate as well as lower frequencies.  The accepted rule of thumb is that you can san to a depth of about</p>
+<p>In practice, 1-<span class="math notranslate nohighlight">\({\rm mm}\)</span> detail is attainable, which is sufficient for many purposes.  Higher frequency ultrasound would allow greater detail, but it does not penetrate as well as lower frequencies.  The accepted rule of thumb is that you can scan to a depth of about</p>
 <div class="math notranslate nohighlight">
 \[ d = 500\lambda \]</div>
 <p>into tissue.  For <span class="math notranslate nohighlight">\(7\ {\rm MHz}\)</span>, this penetration limit is <span class="math notranslate nohighlight">\(500 \times 0.22\ {\rm mm} = 11\ {\rm cm}\)</span>.  Higher frequencies may be employed in smaller organs (e.g., the eye) but are not practical for looking deep into the body.</p>
-<p>In addition to shape information, ultrasonic scans can produce density information superior to that found in X-rays because the intensity of a reflected sound is related to changes in density.  Sound is most strongly reflected a places where density changes are greatest.</p>
+<p>In addition to shape inform ation, ultrasonic scans can produce density inform ation superior to that found in X-rays because the intensity of a reflected sound is related to changes in density.  Sound is most strongly reflected at places where density changes are greatest.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-19" name="sd-tab-set-7" type="radio">
 <label class="sd-tab-label" for="sd-tab-item-19">
@@ -1321,7 +1630,7 @@ Ultrasound Imaging</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-ultrasound-3d-fetus">
 <img alt="Three-dimensional ultrasound surface reconstruction showing the face of a fetus at approximately 27 weeks of pregnancy." class="custom-wide-figure" src="../_images/3D_Fetus_27w.jpg" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.25 </span><span class="caption-text"><strong>Three-dimensional fetal ultrasound.</strong> A 3D ultrasound reconstruction reveals the facial features of a fetus at approximately 27 weeks of pregnancy. Multiple ultrasound measurements are combined to produce a three-dimensional representation of the fetal surface, providing anatomical detail that is more difficult to interpret in a single two-dimensional image. <em>Image: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:27%CE%B5%CE%B2%CE%B44%CE%B7%CE%BC%CE%95%CE%BC%CE%B2%CF%81%CF%85%CE%BF%CE%A0%CE%96_1.jpg">Petros Zarganis, Wikimedia Commons</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</em></span><a class="headerlink" href="#fig-ultrasound-3d-fetus" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.26 </span><span class="caption-text"><strong>Three-dimensional fetal ultrasound.</strong> A 3D ultrasound reconstruction reveals the facial features of a fetus at approximately 27 weeks of pregnancy. Multiple ultrasound measurements are combined to produce a three-dimensional representation of the fetal surface, providing anatomical detail that is more difficult to interpret in a single two-dimensional image. <em>Image: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:27%CE%B5%CE%B2%CE%B44%CE%B7%CE%BC%CE%95%CE%BC%CE%B2%CF%81%CF%85%CE%BF%CE%A0%CE%96_1.jpg">Petros Zarganis, Wikimedia Commons</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</em></span><a class="headerlink" href="#fig-ultrasound-3d-fetus" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1331,7 +1640,7 @@ Doppler Blood-Flow Imaging</label><div class="sd-tab-content docutils">
 <figure class="align-default" id="fig-ultrasound-doppler-blood-flow">
 <img alt="Medical Doppler ultrasound showing color-coded blood flow through a severely narrowed carotid artery and a spectral graph measuring blood velocity." class="custom-wide-figure" src="../_images/Carotid_Stenosis_MmeMim.jpg" />
 <figcaption>
-<p><span class="caption-number">Fig. 16.26 </span><span class="caption-text"><strong>Doppler ultrasound of a narrowed artery.</strong> Color Doppler imaging reveals blood flow through a severely narrowed internal carotid artery. The color display represents the direction and relative velocity of blood flow, while the graph below shows how the measured velocity changes during the cardiac cycle. Blood accelerates through the narrowed region, producing a larger Doppler frequency shift. <em>Image: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Internal_carotid_artery_stenosis_in_ultrasound_near_occlusion.jpg">Mme Mim, Wikimedia Commons</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</em></span><a class="headerlink" href="#fig-ultrasound-doppler-blood-flow" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 16.27 </span><span class="caption-text"><strong>Doppler ultrasound of a narrowed artery.</strong> Color Doppler imaging reveals blood flow through a severely narrowed internal carotid artery. The color display represents the direction and relative velocity of blood flow, while the graph below shows how the measured velocity changes during the cardiac cycle. Blood accelerates through the narrowed region, producing a larger Doppler frequency shift. <em>Image: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Internal_carotid_artery_stenosis_in_ultrasound_near_occlusion.jpg">Mme Mim, Wikimedia Commons</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</em></span><a class="headerlink" href="#fig-ultrasound-doppler-blood-flow" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </div>
@@ -1340,12 +1649,137 @@ Doppler Blood-Flow Imaging</label><div class="sd-tab-content docutils">
 <p>The magnitude of the Doppler shift in an echo is directly proportional to the velocity of whatever reflects the sound.  Because an echo is involved, there is actually a <em>double shift</em>.  The first occurs because the reflector (e.g., fetal heartbeat) is a moving observer and receives a Doppler-shifted frequency.  The reflector then acts as a moving source, producing a second Doppler shift.</p>
 <p>A clever technique is used to measure the Doppler shift in an echo.  The frequency of the echoed sound is superimposed on the broadcast frequency, producing beats.  The beat frequency is</p>
 <div class="math notranslate nohighlight">
-\[ F_{\rm B} = |f_1 - f_2|, \]</div>
+\[ f_{\rm B} = |f_1 - f_2|, \]</div>
 <p>and so it is directly proportional to the Doppler shift (<span class="math notranslate nohighlight">\(f_1-f_2\)</span>) and the reflector’s velocity.  The advantage in this technique is that the Doppler shift is small (because the reflector’s velocity is small), so that greater accuracy would be needed to measure the shift directly.  But measuring the beat frequency is easy (in comparison) and it is not affected if the broadcast frequency varies.  The beat frequency is in the audible range and can be amplified for audio feedback to the medical observer.</p>
 <div class="note admonition">
 <p class="admonition-title">Uses for Doppler-Shifted Radar</p>
 <p>Doppler-shifted radar echoes are used to measure wind velocities in storms as well as aircraft and automobile speeds.  The principle is the same as for Doppler-shifted ultrasound.  There is evidence that bats and dolphins may also sense the velocity of an object (e.g., prey) reflecting their ultrasound signals by observing its Doppler shift.</p>
 </div>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Check Your Understanding</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>How can ultrasound be used both to image a fetus and to destroy targeted tissue?</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The effects depend on the acoustic exposure, including intensity, duration, and focusing. Diagnostic imaging detects echoes while limiting exposure; therapeutic ultrasound deliberately delivers energy to produce effects in targeted tissue. Ultrasound therefore has different uses without being inherently harmless at every exposure. Diagnostic use follows practices that limit unnecessary exposure.</p>
+</div>
+</details><p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Section 17.7</a>.</em></p>
+</div>
+</section>
+<section id="example-problem-the-frequency-of-a-passing-train-horn">
+<h3><span class="section-number">16.4.4. </span>Example Problem: The Frequency of a Passing Train Horn<a class="headerlink" href="#example-problem-the-frequency-of-a-passing-train-horn" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: The Frequency of a Passing Train Horn</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>A train sounds a horn at <span class="math notranslate nohighlight">\(1.5\times10^2\ {\rm Hz}\)</span> while moving at <span class="math notranslate nohighlight">\(35\ {\rm m/s}\)</span> through still air. The sound speed is <span class="math notranslate nohighlight">\(3.4\times10^2\ {\rm m/s}\)</span>. <strong>(a)</strong> Find the frequencies heard by a stationary observer when the train moves directly toward and directly away from the observer. <strong>(b)</strong> Find the frequency heard by the engineer traveling with the horn.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The horn moves through the air while the trackside observer remains stationary. Its motion shortens the wavelength ahead of the train and lengthens the wavelength behind it, so we use the moving-source Doppler relationship with opposite signs for approach and recession. The engineer moves together with the horn; accounting for both motions leaves no Doppler shift between them.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text"><strong>(a)</strong> If <span class="math notranslate nohighlight">\(v_s\)</span> is the positive train speed and <span class="math notranslate nohighlight">\(v_{\rm wave}\)</span> is the sound speed relative to the air, the wavelengths ahead of and behind the train are <span class="math notranslate nohighlight">\((v_{\rm wave}-v_s)/f_s\)</span> and <span class="math notranslate nohighlight">\((v_{\rm wave}+v_s)/f_s\)</span>. Dividing the sound speed by these wavelengths gives</p>
+<div class="amsmath math notranslate nohighlight">
+\[\begin{align*}
+f_{\rm approach}&amp;=f_s\frac{v_{\rm wave}}{v_{\rm wave}-v_s},\\
+f_{\rm recede}&amp;=f_s\frac{v_{\rm wave}}{v_{\rm wave}+v_s}.
+\end{align*}\]</div>
+<p class="sd-card-text">Substituting the given speeds and horn frequency produces</p>
+<div class="amsmath math notranslate nohighlight">
+\[\begin{align*}
+f_{\rm approach}&amp;=(1.5\times10^2\ {\rm Hz})\frac{340\ {\rm m/s}}{340\ {\rm m/s}-35\ {\rm m/s}}\approx1.7\times10^2\ {\rm Hz},\\
+f_{\rm recede}&amp;=(1.5\times10^2\ {\rm Hz})\frac{340\ {\rm m/s}}{340\ {\rm m/s}+35\ {\rm m/s}}\approx1.4\times10^2\ {\rm Hz}.
+\end{align*}\]</div>
+<p class="sd-card-text"><strong>(b)</strong> For an engineer ahead of the horn and moving at its speed, the wavefront encounter speed and the wavelength change by the same factor. Their ratio therefore reduces symbolically to</p>
+<div class="math notranslate nohighlight">
+\[f_{\rm engineer}=\frac{v_{\rm wave}-v_s}{(v_{\rm wave}-v_s)/f_s}=f_s=1.5\times10^2\ {\rm Hz}.\]</div>
+<p class="sd-card-text">An engineer behind the horn obtains the same cancellation with the plus signs.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The observer hears approximately <span class="math notranslate nohighlight">\(170\ {\rm Hz}\)</span> during approach and <span class="math notranslate nohighlight">\(140\ {\rm Hz}\)</span> during recession; these values have two significant figures. The engineer hears the unchanged <span class="math notranslate nohighlight">\(150\ {\rm Hz}\)</span> horn. The modest shifts are consistent with a train speed much smaller than the sound speed, and their directions agree with compression and spreading of the wavefronts.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms">OpenStax, College Physics 2e, Example 17.4</a>.</em></p>
+</section>
+<section id="example-problem-ultrasound-reflection-at-a-tissue-boundary">
+<h3><span class="section-number">16.4.5. </span>Example Problem: Ultrasound Reflection at a Tissue Boundary<a class="headerlink" href="#example-problem-ultrasound-reflection-at-a-tissue-boundary" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: Ultrasound Reflection at a Tissue Boundary</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>Fat has a density of <span class="math notranslate nohighlight">\(925\ {\rm kg/m^3}\)</span> and a sound speed of <span class="math notranslate nohighlight">\(1.45\times10^3\ {\rm m/s}\)</span>. <strong>(a)</strong> Determine its acoustic impedance. <strong>(b)</strong> Determine the fraction of ultrasound intensity reflected at a flat fat–muscle boundary at normal incidence, using the tabulated muscle impedance <span class="math notranslate nohighlight">\(1.70\times10^6\ {\rm kg/(m^2\,s)}\)</span>. Neglect absorption at the boundary.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">Acoustic impedance measures how strongly the medium’s pressure response is coupled to particle motion. We calculate the fat’s impedance from its density and sound speed and then compare it with the given muscle impedance. For a plane wave striking a flat boundary normally, the reflected fraction depends on the square of the impedance difference divided by the square of their sum.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text"><strong>(a)</strong> The acoustic impedance is the product of density and sound speed, so the symbolic relation is</p>
+<div class="math notranslate nohighlight">
+\[Z_{\rm fat}=\rho_{\rm fat}v_{\rm fat}.\]</div>
+<p class="sd-card-text"><strong>(b)</strong> If <span class="math notranslate nohighlight">\(R_I\)</span> denotes reflected intensity divided by incident intensity, the normal-incidence boundary model gives</p>
+<div class="math notranslate nohighlight">
+\[R_I=\left(\frac{Z_{\rm muscle}-Z_{\rm fat}}{Z_{\rm muscle}+Z_{\rm fat}}\right)^2=\left(\frac{Z_{\rm muscle}-\rho_{\rm fat}v_{\rm fat}}{Z_{\rm muscle}+\rho_{\rm fat}v_{\rm fat}}\right)^2.\]</div>
+<p class="sd-card-text">Substitution into the impedance expression gives</p>
+<div class="math notranslate nohighlight">
+\[Z_{\rm fat}=(925\ {\rm kg/m^3})(1.45\times10^3\ {\rm m/s})\approx1.34\times10^6\ {\rm kg/(m^2\,s)}.\]</div>
+<p class="sd-card-text">Retaining the unrounded product when evaluating the reflected fraction gives</p>
+<div class="math notranslate nohighlight">
+\[R_I=\left[\frac{1.70\times10^6\ {\rm kg/(m^2\,s)}-(925\ {\rm kg/m^3})(1.45\times10^3\ {\rm m/s})}{1.70\times10^6\ {\rm kg/(m^2\,s)}+(925\ {\rm kg/m^3})(1.45\times10^3\ {\rm m/s})}\right]^2\approx0.014.\]</div>
+<p class="sd-card-text">Multiplying the fraction by <span class="math notranslate nohighlight">\(100\%\)</span> gives approximately <span class="math notranslate nohighlight">\(1.4\%\)</span>. The small difference between the impedances limits the useful precision of this reflected fraction.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The fat’s acoustic impedance is <span class="math notranslate nohighlight">\(1.34\times10^6\ {\rm kg/(m^2\,s)}\)</span>, and approximately <span class="math notranslate nohighlight">\(1.4\%\)</span> of the incident intensity is reflected. This small reflection is reasonable because fat and muscle have similar impedances. The fraction lies between zero and one, and the remaining intensity crosses the boundary in this idealized lossless model.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Example 17.7</a>.</em></p>
+</section>
+<section id="example-problem-a-double-doppler-shift-from-moving-blood">
+<h3><span class="section-number">16.4.6. </span>Example Problem: A Double Doppler Shift from Moving Blood<a class="headerlink" href="#example-problem-a-double-doppler-shift-from-moving-blood" title="Link to this heading">#</a></h3>
+<div class="etamu-exercise admonition">
+<p class="admonition-title">Example Problem: A Double Doppler Shift from Moving Blood</p>
+<p><strong>The Problem</strong></p>
+<blockquote>
+<div><p>A stationary transducer emits ultrasound at a precisely set frequency of <span class="math notranslate nohighlight">\(f_s=2.500000\ {\rm MHz}\)</span>. Blood moves directly toward it at <span class="math notranslate nohighlight">\(20.0\ {\rm cm/s}\)</span>, and the sound speed in the tissue is <span class="math notranslate nohighlight">\(1540\ {\rm m/s}\)</span>. Treat the tissue as stationary. Find <strong>(a)</strong> the frequency received by the blood, <strong>(b)</strong> the frequency of the returning echo at the transducer, and <strong>(c)</strong> the beat frequency between the emitted and returning waves. Report the small frequency shifts to the nearest hertz.</p>
+</div></blockquote>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 etamu-dropdown">
+<summary class="sd-summary-title sd-card-header etamu-dropdown-title sd-bg-secondary sd-bg-text-secondary">
+<span class="sd-summary-icon"><svg version="1.1" width="1.0em" height="1.0em" class="sd-octicon sd-octicon-pencil" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg></span><span class="sd-summary-text">Show worked solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body etamu-dropdown-body docutils">
+<p class="sd-card-text"><strong>The Model</strong></p>
+<p class="sd-card-text">The blood first acts as an observer moving toward the stationary transducer. It then scatters the wave back and acts as a moving source approaching the transducer. Both steps increase the frequency. We treat the motion as collinear with the beam and neglect changes in the sound speed, then combine the two Doppler factors before evaluating the beat frequency.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Math</strong></p>
+<p class="sd-card-text"><strong>(a)</strong> Let <span class="math notranslate nohighlight">\(u\)</span> be the positive speed of the approaching blood and let <span class="math notranslate nohighlight">\(v\)</span> be the sound speed. The moving-observer relationship gives the frequency received by the blood as</p>
+<div class="math notranslate nohighlight">
+\[f_{\rm blood}=f_s\frac{v+u}{v}=f_s+\frac{f_su}{v}.\]</div>
+<p class="sd-card-text"><strong>(b)</strong> The returning wave has the blood as its moving source. Applying the moving-source relationship to the received frequency and combining the two factors gives</p>
+<div class="math notranslate nohighlight">
+\[f_{\rm echo}=f_{\rm blood}\frac{v}{v-u}=f_s\frac{v+u}{v-u}.\]</div>
+<p class="sd-card-text"><strong>(c)</strong> Because the echo has the higher frequency, its beat frequency with the transmitted wave is the positive difference. Simplifying this difference before substituting avoids subtracting two rounded megahertz values,</p>
+<div class="math notranslate nohighlight">
+\[f_{\rm B}=f_{\rm echo}-f_s=f_s\left(\frac{v+u}{v-u}-1\right)=\frac{2f_su}{v-u}.\]</div>
+<p class="sd-card-text">The blood speed is <span class="math notranslate nohighlight">\(0.200\ {\rm m/s}\)</span>. Substitution into the first shift and the beat-frequency expression gives</p>
+<div class="amsmath math notranslate nohighlight">
+\[\begin{align*}
+f_{\rm blood}-f_s&amp;=\frac{(2.500000\times10^6\ {\rm Hz})(0.200\ {\rm m/s})}{1540\ {\rm m/s}}\approx325\ {\rm Hz},\\
+f_{\rm B}&amp;=\frac{2(2.500000\times10^6\ {\rm Hz})(0.200\ {\rm m/s})}{1540\ {\rm m/s}-0.200\ {\rm m/s}}\approx649\ {\rm Hz}.
+\end{align*}\]</div>
+<p class="sd-card-text">The received frequency is therefore approximately <span class="math notranslate nohighlight">\(f_s+325\ {\rm Hz}\)</span>, and the returning frequency is approximately <span class="math notranslate nohighlight">\(f_s+649\ {\rm Hz}\)</span>. Expressing these frequencies as offsets from the precisely set carrier preserves the physically useful precision of the small shifts.</p>
+<hr class="docutils" />
+<p class="sd-card-text"><strong>The Conclusion</strong></p>
+<p class="sd-card-text">The blood receives a frequency approximately <span class="math notranslate nohighlight">\(325\ {\rm Hz}\)</span> above the emitted frequency, and the transducer receives an echo approximately <span class="math notranslate nohighlight">\(649\ {\rm Hz}\)</span> above it. The beat frequency is therefore <span class="math notranslate nohighlight">\(649\ {\rm Hz}\)</span>. Since the blood speed is much smaller than the sound speed, the two-pass shift is approximately twice the one-pass shift, while both remain tiny compared with the megahertz carrier.</p>
+</div>
+</details></div>
+<p><em>Adapted from <a class="reference external" href="https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound">OpenStax, College Physics 2e, Example 17.8</a>.</em></p>
 </section>
 </section>
 <section id="homework">
@@ -1477,20 +1911,30 @@ Doppler Blood-Flow Imaging</label><div class="sd-tab-content docutils">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-nature-of-sound">16.1. The Nature of Sound</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-as-a-pressure-wave">16.1.1. Sound as a Pressure Wave</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-sound">16.1.2. Properties of Sound</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-wavelengths-at-the-limits-of-hearing">16.1.3. Example Problem: Wavelengths at the Limits of Hearing</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-intensity-and-sound-level">16.2. Sound Intensity and Sound Level</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sound-intensity-and-sound-level">16.2. Sound Intensity and Sound Level</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-from-pressure-amplitude-to-sound-level">16.2.1. Example Problem: From Pressure Amplitude to Sound Level</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-doubling-the-sound-intensity">16.2.2. Example Problem: Doubling the Sound Intensity</a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-and-human-hearing">16.3. Resonance and Human Hearing</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-a-open-tube-closed-at-one-end">16.3.1. Resonance for a Open Tube Closed at One End</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-a-open-tube-at-both-ends">16.3.2. Resonance for a Open Tube at Both Ends</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-an-open-tube-closed-at-one-end">16.3.1. Resonance for an Open Tube Closed at One End</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-for-an-open-tube-at-both-ends">16.3.2. Resonance for an Open Tube at Both Ends</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#human-hearing-and-perception">16.3.3. Human Hearing and Perception</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-hearing-mechanism">16.3.4. The Hearing Mechanism</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-a-tube-closed-at-one-end">16.3.5. Example Problem: A Tube Closed at One End</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-reading-equal-loudness-contours">16.3.6. Example Problem: Reading Equal-Loudness Contours</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#doppler-effect-and-ultrasound">16.4. Doppler Effect and Ultrasound</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-doppler-effect">16.4.1. The Doppler Effect</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ultrasound-in-medical-therapy">16.4.2. Ultrasound in Medical Therapy</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ultrasound-in-medical-diagnostics">16.4.3. Ultrasound in Medical Diagnostics</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-the-frequency-of-a-passing-train-horn">16.4.4. Example Problem: The Frequency of a Passing Train Horn</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-ultrasound-reflection-at-a-tissue-boundary">16.4.5. Example Problem: Ultrasound Reflection at a Tissue Boundary</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-problem-a-double-doppler-shift-from-moving-blood">16.4.6. Example Problem: A Double Doppler Shift from Moving Blood</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#homework">16.5. Homework</a><ul class="nav section-nav flex-column">
